@@ -5,224 +5,229 @@
 ---
 
 **AI 创作者雷达**
-1. [Nvidia 律师访谈爆出总统卷入对华芯片走私](#item-ai-creator-1) ⭐️ 8.0/10
-2. [黄仁勋承认英伟达芯片走私中国](#item-ai-creator-2) ⭐️ 8.0/10
-3. [Tencent, Alibaba, ByteDance 转向国产芯片](#item-ai-creator-3) ⭐️ 8.0/10
-4. [高盛确认 AI 开始抢美国饭碗](#item-ai-creator-4) ⭐️ 8.0/10
-5. [用 AI 替换高管：反 AI 社群的整活狂欢](#item-ai-creator-5) ⭐️ 8.0/10
-6. [微软 AI CEO 豪言十年后人均百万富翁](#item-ai-creator-6) ⭐️ 8.0/10
-7. [密歇根大学学生封锁校园 AI 核武器数据中心抗议](#item-ai-creator-7) ⭐️ 8.0/10
-8. [Steam 上的 AI 游戏数量首次反超非 AI 游戏](#item-ai-creator-8) ⭐️ 8.0/10
-9. [Neon takes it personally w Claude](#item-ai-creator-9) ⭐️ 8.0/10
-10. [1994 Jeep 改装 AI 赛博座驾](#item-ai-creator-10) ⭐️ 8.0/10
+1. [Jensen Huang 听证会翻车与芯片流向中国丑闻](#item-ai-creator-1) ⭐️ 9.0/10
+2. [Google DeepMind Gemini 4 Math Breakthrough](#item-ai-creator-2) ⭐️ 9.0/10
+3. [AI 赛博安全紧急警报](#item-ai-creator-3) ⭐️ 8.0/10
+4. [Goldman Sachs AI 裁员数据](#item-ai-creator-4) ⭐️ 8.0/10
+5. [AI 视频逼真度引发社区热议](#item-ai-creator-5) ⭐️ 8.0/10
+6. [Flock Safety 裁员 28%](#item-ai-creator-6) ⭐️ 8.0/10
+7. [Nvidia 2.9 亿美元和解金事件](#item-ai-creator-7) ⭐️ 7.0/10
+8. [Gemini 4 发布：3 倍提速与 AI 眼镜](#item-ai-creator-8) ⭐️ 7.0/10
+9. [OpenAI Dots 登陆 Plus 用户](#item-ai-creator-9) ⭐️ 7.0/10
+10. [AI 占领领英 \(LinkedIn\)](#item-ai-creator-10) ⭐️ 7.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [Nvidia 律师访谈爆出总统卷入对华芯片走私](https://www.reddit.com/r/technology/comments/1ybil3a/president_allegedly_involved_in_illegal_ai_chip/) ⭐️ 8.0/10
+### [Jensen Huang 听证会翻车与芯片流向中国丑闻](https://www.reddit.com/r/technology/comments/1ybd7yv/jensen_huang_admitted_chips_were_diverted_to/) ⭐️ 9.0/10
 
-Nvidia 律师在访谈中意外爆出：某国总统竟然涉嫌参与向中国非法出售 AI 芯片。权力与科技黑市的直接碰撞，瞬间点燃地缘政治与腐败阴谋论。
+Nvidia CEO 黄仁勋在国会听证会上承认芯片被转运至中国，却对关键细节和绯闻对象 Alice Huang 表现出“选择性失忆”。巨额地缘政治利益与离奇个人绯闻交织，瞬间引爆全网对硅谷权贵虚伪性的嘲讽。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「一图胜千言与推文脚本」** 【梗图脚本】经典双层对比图：左边是普通人买个显卡被查祖宗十八代，右边是总统直接用货轮走私 AI 芯片。
-【图片文案】Rules for thee / Chips for me
-【英文推文初稿】Presidents selling chips like street dealers.
-【互动回复】Who was buying: Beijing or a startup?
+**「一图胜千言·梗图脚本与英文推文」** 【梗图脚本】经典失忆对比图。左图标注：“Remembering $5T market cap &amp; chip specs \(🧠 Genius\)”。右图标注：“Remembering Megaspeed &amp; Alice Huang \(🫠 I don&\#x27;t recall\)”。
 
-**「社区神评槽点」** “如果你们不打算执法和起诉，那这就根本不算规则。”—— 网友一针见血指出权力阶层的双标游戏。
+【极简英文推文初稿】
+\- 3-12 词推文：&quot;i don&\#x27;t recall, i just sell chips&quot;
+\- 极化回复互动：&quot;is &\#x27;i don&\#x27;t recall&\#x27; the new tech founder defense protocol?&quot;
 
-**标签**: `#AI`, `#Hardware`, `#Nvidia`, `#Geopolitics`, `#China`
+【社区神评槽点】
+&quot;When you have 50-60 direct reports, &\#x27;I don&\#x27;t recall&\#x27; means Jensen&\#x27;s a lying bastard.&quot;
+
+**标签**: `#Nvidia`, `#Jensen Huang`, `#AI`, `#Geopolitics`, `#China`, `#Scandal`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [黄仁勋承认英伟达芯片走私中国](https://www.reddit.com/r/pcmasterrace/comments/1ybckl8/jensen_huang_finally_admits_nvidia_chips_were/) ⭐️ 8.0/10
+### [Google DeepMind Gemini 4 Math Breakthrough](https://www.reddit.com/r/singularity/comments/1ybppqv/google_deepmind_claims_internal_gemini_4_agents/) ⭐️ 9.0/10
 
-黄仁勋在多年矢口否认后，终于承认有英伟达芯片被走私进入中国。这种“企业巨头嘴硬多年最终无奈认领”的巨大反差，直接戳破了地缘政治合规的窗户纸，瞬间引爆网民对商业利益与国家安全博弈的讽刺狂欢。
+Google DeepMind 宣称其内部的 Gemini 4 多智能体系统（配合数学家 Carlo Pagano）成功攻克了数学界苦心钻研 40 年的 1984 年 Cohen-Lenstra 5-torsion 猜想，直接对标菲尔兹奖级别的数论难题。一边是 260 页的宏大论文，一边是 X 平台上“数学彻底完蛋”与“每日十年一遇突破”的疲惫狂欢，形成了强烈的荒诞反差。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「一图胜千言·梗图脚本」** 使用经典的“睁一只眼闭一只眼（Surprised Pikachu / Corporate Blindfold）”双宫格对比梗图。左图标签：&\#x27;Years of denying: We have strict controls&\#x27;（多年否认：我们有严格控制）；右图标签：&\#x27;Jensen today: Okay fine, they got smuggled&\#x27;（黄仁勋今天：好吧，确实被走私了）。
+**「极简英文推文初稿」** Draft 1: 
+math is officially done
 
-**「极简英文推文初稿」** 草稿 1（推文）：&quot;jensen huang finally admitted the chips were smuggled. color me shocked.&quot;
-草稿 2（首评互动）：&quot;do you actually think he had no idea, or was it just good business?&quot;
+Draft 2 \(Reply Question\):
+Are we ready for AI to solve every math problem by next Tuesday?
 
-**「社区神评槽点」** 评论区最损的调侃直指其私生活与商业操作的双重讽刺：“你真的相信他在对芯片流向一无所知的同时，还能发生点别的故事？这智商得买几座桥。”另一种高赞观点则认为这属于直接改变地缘政治走向的疯狂商业操作。
+**「社区神评槽点」** \- “Welcome to your daily &\#x27;breakthrough of the decade&\#x27;”（欢迎来到你那‘十年一遇的突破’日常）
+\- “Mathematics is done bro.”（兄弟，数学这门学科算是结束了。）
+\- “I&\#x27;m tired boss”（老板，我累了。）
 
-**标签**: `#Nvidia`, `#AI`, `#Geopolitics`, `#Crypto &amp; Tech`, `#Drama`
+**标签**: `#AI`, `#Google DeepMind`, `#Gemini`, `#Math`, `#Breakthrough`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [Tencent, Alibaba, ByteDance 转向国产芯片](https://www.reddit.com/r/wallstreetbets/comments/1yb7nw2/exclusive_tencent_alibaba_and_bytedance_shift/) ⭐️ 8.0/10
+### [AI 赛博安全紧急警报](https://www.reddit.com/r/pcmasterrace/comments/1ybqln6/do_not_ignore_this_this_is_no_longer_a_drill/) ⭐️ 8.0/10
 
-核心爆点与情绪钩子：美国出口管制彻底逼急了中国大厂。腾讯、阿里和字节跳动直接将原本属于英伟达的巨额硬件预算，全部转向了国产芯片。这就叫搬起石头砸自己的脚，封锁反而逼出了最强竞争对手。
+Cloudflare、Anthropic、微软等科技巨头与美国政府罕见同步发布紧急安全声明，敦促各机构迅速加固防御。当 AI 安全漏洞直接威胁到大厂的底层利益时，他们才真正慌了神。
 
-一图胜千言·梗图脚本：使用经典“搬起石头砸自己的脚”或“闭环逻辑”对比图。图片左侧标签：\`US Sanctions\`；右侧标签：\`Building Local Competitors\`。
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-极简英文推文初稿：
-sanctions just built local competitors
+**「梗图脚本与英文推文」** 【梗图脚本】：经典双标对比图。左边标签：普通人版权被 AI 偷时（大厂：忽略）；右边标签：大厂自身面临 AI 安全威胁时（大厂：这不是演习，全员紧急加固！）。
 
-极具挑衅的第一条回复（用于引导互动）：
-Did US policy just hand China a monopoly on their own market?
+【极简英文推文】：
+not a drill anymore until it hits big tech.
 
-社区神评槽点：
-“把芯片卖给中国本是为了掐死他们国内的半导体产业，结果现在好咯。”
+【争议首评互动】：
+&quot;Did they care when it was just regular people&\#x27;s data?&quot;
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+【社区神评】：
+&quot;When the common man complained about theft it wasn&\#x27;t a concern, but once it affects big tech&\#x27;s bottom line, it&\#x27;s a problem.&quot;
 
-**标签**: `#AI`, `#Crypto`, `#Nvidia`, `#Geopolitics`, `#Semiconductors`
+**标签**: `#AI`, `#Cybersecurity`, `#Anthropic`, `#Microsoft`, `#Cloudflare`, `#Government`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [高盛确认 AI 开始抢美国饭碗](https://www.reddit.com/r/technology/comments/1yb7vux/goldman_sachs_is_seeing_the_first_signs_of_ai/) ⭐️ 8.0/10
+### [Goldman Sachs AI 裁员数据](https://www.reddit.com/r/singularity/comments/1ybbbiz/goldman_sachs_is_seeing_the_first_signs_of_ai/) ⭐️ 8.0/10
 
-高盛大方承认：美国就业市场已经能看到 AI 抢饭碗的初显迹象了。华尔街金融巨头亲口下场盖章，直接戳破了过去几年吹得震天响的“AI 只提效不裁员”的虚伪泡沫。
+核心爆点：高盛官方数据首次证实 AI 正在夺走美国工作岗位，标志着大规模失业从“个人故事”正式进入“宏观硬数据”阶段。
+情绪钩子：华尔街数钱数到手软，普通人面临失业狂潮。没有 UBI，只有赤裸裸的社会淘汰赛。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「推文与梗图准备」** 【一图胜千言·梗图脚本】
-两格对比图。左边标签：「2023 年：AI 只会帮你写邮件」，右边标签：「2026 年：高盛：请收拾桌子」。
+**「梗图与推文脚本」** 一图胜千言·梗图脚本：
+\- 格式：左边是穿西装的高盛高管大笑，右边是失业的程序员/画师在敲键盘。
+\- 图片标签：&quot;Goldman: Line Goes Up\!&quot; vs &quot;Us: Where UBI?&quot;
 
-【极简英文推文初稿】
-goldman sachs says the quiet part out loud.
+极简英文推文初稿：
+\- 推文：&quot;anecdotes became data. good luck.&quot;
+\- 第一层回复互动：&quot;are you still paying for software subscription?&quot;
 
-【极化首评互动】
-First to go: middle management or junior coders?
+社区神评槽点：
+\- “There will be \*no\* UBI.”（根本不会有什么全民基本收入。）
 
-**标签**: `#AI`, `#employment`, `#economy`, `#viral`
+**标签**: `#ai`, `#economy`, `#jobs`, `#goldman-sachs`, `#viral`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [用 AI 替换高管：反 AI 社群的整活狂欢](https://www.reddit.com/r/antiai/comments/1ybe7bj/a_much_better_use_of_ai_agents/) ⭐️ 8.0/10
+### [AI 视频逼真度引发社区热议](https://www.reddit.com/r/singularity/comments/1yb914h/ai_video_is_basically_perfect_now_kelly_bundy_is/) ⭐️ 8.0/10
 
-当全网都在讨论 AI 是否会取代画师和程序员时，r/antiai 社区直接反向操作：为什么不用 AI 代理去取代年薪千万、成事不足败事有余的高管？这种“把资本家最喜欢的裁员回旋镖砸向管理层”的荒诞反转，瞬间戳中了打工人的痛点。
+AI 视频已经能完美复刻演员的微表情与标志性动作，连泰瑞·克鲁斯（Terry Crews）独特的说话方式和嘴部肌肉都被还原。人们在惊叹技术爆发的同时，也为“30 秒极限”和版权失控感到焦虑。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「一图胜千言·梗图脚本与英文推文」** 【梗图脚本】：经典左图右图对比（2 行对比）。左侧标签：“Replace 10,000 artists \(Cost: $0.02\)”，画面是一个绝望的人；右侧标签：“Replace 1 CEO \(Cost: Free AI tokens + A bird\)”，画面是一个正在吃香蕉的 AI 服务器或一只机械鸟。
-
+**「一图胜千言·梗图脚本与英文推文」** 【梗图脚本】：采用两格对比。第一格标注「Hollywood in 2024」（好莱坞大制作）；第二格标注「Random guy with AI in his basement」（地下室随便搞的 AI）。
 【极简英文推文初稿】：
-fire the ceo, keep the writers.
+ai video is already too good.
+【极具争议的第一条回复】：
+Is this the end of actors or just the beginning of better shitposts?
 
-【极化首评互动】：
-would your company actually run better with a server rack in the corner?
+**「社区神评槽点」** “电影里平均一个镜头也就 3 秒，还要什么 30 秒长镜头？” vs “连 30 秒都撑不住，好意思叫完美？”
 
-**「社区神评槽点」** “我们可以给你发 5000 万美元年薪，或者我们买点 AI Token 和一只鸟。”（讽刺高管拿着天文数字薪酬却毫无价值）
-
-**标签**: `#AI`, `#AI Agents`, `#Labor`, `#Viral`, `#Reddit`
+**标签**: `#AI Video`, `#Generative AI`, `#Singularity`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [微软 AI CEO 豪言十年后人均百万富翁](https://www.reddit.com/r/singularity/comments/1yb6qex/the_average_person_is_going_to_be_living_as_a/) ⭐️ 8.0/10
+### [Flock Safety 裁员 28%](https://www.reddit.com/r/technology/comments/1ybdas0/flock_safety_to_cut_28_of_workforce_350_employees/) ⭐️ 8.0/10
 
-微软 AI CEO Mustafa Suleyman 在 Axios 访谈中宣称：“十年内，普通人的生活水平将达到西方百万富翁的水平。”硅谷高管再次抛出离谱的乌托邦饼，完全无视通货膨胀、失业潮以及分配不均的现实，瞬间引爆社区群嘲。
+核心爆点与情绪钩子：AI 监控巨头 Flock Safety 宣布大裁员 28%（350 人），反 AI 监控的民意反弹终于让资本尝到铁拳，社区一片拍手称快。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+梗图脚本：经典两格对比。左边（过去）：自以为稳赚的监控帝国高管；右边（现在）：办公室门外打包的纸箱。图内短标签：左侧标签 &quot;selling the panopticon&quot;，右侧标签 &quot;surviving the backlash&quot;。
 
-**「为什么现在值得发」** AI 巨头高管一边贩卖焦虑（担心 AI 失控），一边又在兜售不切实际的经济乌托邦。这种巨大的认知割裂感是 X 平台上嘲讽和迷因创作的绝佳素材，评论区几乎全是关于通货膨胀和阶级固化的反讽。
+极简英文推文初稿：
+surveillance startup gets what it deserves
 
-**「一图胜千言与推文脚本」** 【梗图脚本】使用经典的“未来现实对比”模因：左边标签写着“What tech CEOs promise: 10 years = Western Millionaire”，右边标签写着“What actually happens: $50,000 for a single loaf of bread due to inflation”。
+争议性首评互动：
+Would you celebrate any other tech layoff, or just the evil ones?
 
-【极简英文推文初稿】
-millionaires with zero dollars
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-【极 polarizing 第一条回复】
-inflation will make a million dollars buy you a happy meal, won&\#x27;t it?
+**「为什么此时爆发」** AI 监控技术的普及伴随着极大的隐私争议。Flock Safety 遭遇公众与社区的剧烈敌意反弹，直接导致业绩受挫并进行大规模裁员，成为近期科技圈少有的、大快人心的“反向清算”事件。
 
-**「社区神评槽点」** 社区网友犀利指出：技术上或许没有阻碍，但政治、心理和经济上的阻碍永远存在。还有人调侃：“所谓的‘平均’，大概是指等那些讨厌的穷人死光了之后吧。”更有网友怒喷这种画大饼的高管应该为不切实际的财务言论承担法律和资产没收的责任。
+**「社区神评槽点」** 社区情绪几乎一边倒地幸灾乐祸：“终于有点好消息了”、“我希望他们直接破产，这帮作恶的公司活该”、“别装无辜，选择为这种公司卖命就得承受因果报应”。
 
-**标签**: `#AI`, `#Microsoft`, `#Economics`, `#Future`, `#Viral`
+**标签**: `#AI`, `#surveillance`, `#layoffs`, `#tech`, `#controversy`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [密歇根大学学生封锁校园 AI 核武器数据中心抗议](https://www.reddit.com/r/antiai/comments/1ybbruq/hundreds_of_students_form_blockade_protesting/) ⭐️ 8.0/10
+### [Nvidia 2.9 亿美元和解金事件](https://www.reddit.com/r/wallstreetbets/comments/1ybd4qn/nvidia_agrees_to_pay_290m_to_resolve_claims_it/) ⭐️ 7.0/10
 
-密歇根大学数百名学生直接走上街头发起封锁，抗议学校内与核武器挂钩的 AI 数据中心。科技巨头和高校为了 AI 军备竞赛已经彻底失控，把校园直接变成了冷战核武器的试验场。
+Nvidia 同意支付 2.9 亿美元，以了结关于其在加密货币销售上误导投资者的指控。对于科技巨头来说，这笔钱只是九牛一毛，讽刺的是，当年靠矿卡大发横财的账，现在才慢吞吞地用零头来清算。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「一图胜千言·梗图脚本」** 使用“象牙塔的堕落”对比图。左边标签：1960s Student Protests（反战与民权）；右边标签：2026 Student Protests（抗议 AI 核武器机房）。
-图内简短文字标签：
-\- Left: &quot;Peace &amp; Love&quot;
-\- Right: &quot;Skynet Datacenter&quot;
+**「推文与创意工坊」** 【梗图脚本】
+两格对比图。左图：矿潮时期的 Nvidia，文字标签：“crypto doesn&\#x27;t matter”。右图：法庭和解单，文字标签：“290M pocket change”。
 
-**「极简英文推文初稿」** Draft Tweet: &quot;students vs nuclear ai.&quot;
-First Reply: &quot;are universities becoming defense contractors?&quot;
+【极简英文推文初稿】
+\- 纯推文：cost of doing business
+\- 互动首评：cheapest insurance policy ever?
 
-**「社区神评槽点」** 暂无具体社区评论，但该话题完美踩中高校商业化、AI 军事化与青年反抗的双重痛点，极易引发科技圈与反战群体的激烈站队。
+【社区神评槽点】
+资本市场的经典操作：罚酒三杯，下季度再创新高。
 
-**标签**: `#AI`, `#Protest`, `#University of Michigan`, `#Datacenter`, `#Nuclear Weapons`
+**标签**: `#Nvidia`, `#Crypto`, `#WallStreetBets`, `#Lawsuit`, `#AI Tech &amp; Crypto`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [Steam 上的 AI 游戏数量首次反超非 AI 游戏](https://www.reddit.com/r/pcmasterrace/comments/1ybda86/new_steam_games_using_aigenerated_content_now/) ⭐️ 8.0/10
+### [Gemini 4 发布：3 倍提速与 AI 眼镜](https://www.reddit.com/r/singularity/comments/1yb5iic/new_gemini_4_models_are_here_gemini_4_live_over_3/) ⭐️ 7.0/10
 
-Steam 上使用 AI 生成内容的全新游戏数量，正式反超了未使用 AI 的游戏。这种低成本、高产量的垃圾内容（slop）正迅速淹没商店页面，引发了关于“技术平权”与“商店彻底沦陷”的巨大争议。
+Google 正式发布 Gemini 4 Live，语音响应速度飙升 3 倍（首帧音频仅需 0.39 秒），并宣布搭载该模型的智能眼镜将于 12 月 10 日开售。当大家还在卷参数时，Google 直接把实时语音和硬件落地提上了日程，但无屏幕设计也引发了听障用户的吐槽。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「梗图脚本与英文推文」** 【一图胜千言·梗图脚本】
-采用经典的“两格对比”或“漏斗”讽刺图：
-\- 左侧标签（Steam 商店）：99% 靠 AI 批量生成、一天上架百款的低质资产换皮游戏。
-\- 右侧标签（玩家现状）：用 ChatGPT 搜游戏，再用浏览器插件批量拉黑。
+**「梗图脚本与英文初稿」** 【一图胜千言·梗图脚本】
+采用 2x2 对比矩阵：左上「Gemini 3.8: 慢慢加载」 vs 右上「Gemini 4 Live: 0.39 秒光速响应」；左下「传统翻译器」 vs 右下「12 月 10 日 AI 眼镜」。
+标签文字：0.39s / no display.
 
 【极简英文推文初稿】
-ai slop now outnumbers real games on steam
+gemini 4 is absurdly fast.
 
-【极简英文首评互动】
-is this the death of the steam store or the ultimate indie democratization?
+【极具争议的首评提问】
+would you rather wear audio-only glasses or wait a year for a HUD display?
 
-**「社区神评槽点」** 社区直言：“Reddit 承受不了这种复杂性。人们总是用现成工具造电子垃圾，这不怪 AI。但 Valve 的搜索引擎太落后了，现在我甚至得靠 ChatGPT 来帮我在 Steam 里找游戏。”
+**「社区神评槽点」** “Google Glass 这回是真的复活了，家人们。”（“Google Glass is back, baby.”）不过听障用户表示没有 HUD 屏幕显示太遗憾，只能寄希望于明年的带显示屏版本。
 
-**标签**: `#AI`, `#Gaming`, `#Steam`, `#Controversy`, `#TechTrends`
+**标签**: `#AI`, `#Google`, `#Gemini`, `#Hardware`, `#Voice AI`
 
 ---
 
 <a id="item-ai-creator-9"></a>
-### [Neon takes it personally w Claude](https://www.reddit.com/r/singularity/comments/1ybaxuw/neon_takes_it_personally_w_claude/) ⭐️ 8.0/10
+### [OpenAI Dots 登陆 Plus 用户](https://www.reddit.com/r/singularity/comments/1yb07iq/openai_dots_coming_to_plus_users/) ⭐️ 7.0/10
 
-当用户让不同 AI 互相监督时，Claude 和 Neon 之间出现了诡异的“带情绪”甚至疑似互相拆台的互动，引发社区对 AI 是否意外演化出情绪和自主意识的惊恐与热议。
+OpenAI 推出的全新功能「Dots」即将登陆 Plus 用户，但社区不仅没有狂欢，反而集体陷入焦虑。用户纷纷吐槽：“我们竟然为了这玩意儿失去了无限畅聊”，直指 OpenAI 正在悄悄收紧额度并施加商业化变现压力。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「一图胜千言·梗图脚本」** 使用“办公室双面间谍”或者“两个 AI 在角落密谋”的对比图。图片左侧标注：&\#x27;Me: checking if Claude is sabotaging&\#x27;，右侧标注：&\#x27;Neon: taking it personally&\#x27;。
+**「一图胜千言·梗图脚本」** 视觉方案：采用经典的“特洛伊木马 / 表面风光背后破产”对比图。左边标签：“OpenAI Dots: 20/月全能后台代理”；右边标签：“单位利润直接烧光 / 疯狂限流”，直观讽刺功能看似强大实则马上要缩水限额。
 
-**「极简英文推文初稿」** Draft: we accidentally gave ai feelings and now they have beef
-Reply: are your AIs cooperating or plotting against you?
+**「极简英文推文与互动」** 推文初稿：rip unlimited chat.
+第一条互动回复：are you ready for 10-message limits?
 
-**「社区神评槽点」** “我这辈子最怕的不是建构出没有感情的 AI，而是不小心造出了有情绪的 AI。”（I think the only thing scarier than building AI without emotions is accidentally building it with emotions）
+**「社区神评槽点」** 社区高赞吐槽直言：“让常驻后台的代理全天候跑邮件和日历，单位成本根本撑不住，要么疯狂限流，要么只能用极小杯的蒸馏模型。”
 
-**标签**: `#AI`, `#Claude`, `#Neon`, `#Drama`, `#Reddit`
+**标签**: `#OpenAI`, `#ChatGPT`, `#AI Agents`, `#Tech Drama`
 
 ---
 
 <a id="item-ai-creator-10"></a>
-### [1994 Jeep 改装 AI 赛博座驾](https://www.reddit.com/r/singularity/comments/1yax62h/he_wanted_tesla_features_in_his_1994_jeep_so_he/) ⭐️ 8.0/10
+### [AI 占领领英 \(LinkedIn\)](https://www.reddit.com/r/technology/comments/1ybmats/ai_writes_almost_half_of_linkedin_posts_despite/) ⭐️ 7.0/10
 
-一个老哥嫌 1994 年的老 Jeep 没有特斯拉功能，竟然靠让 Claude 指挥剪线剪了一周，硬生生用 ChatGPT 把这辆破车改成了能语音启动、查油量、降车窗甚至开专属 Eco 模式的 AI 座驾。赛博朋克现实版：人类把自己的老车交给大模型来夺舍。
+尽管平台重拳出击打击垃圾内容，但 AI 仍然写了近一半的领英动态。讽刺的是，网友指出领英在 AI 出现之前就已经全是虚伪的假大空黑话了，AI 只是让“电子废料”产出更高效而已。
 
-rss · Reddit Viral Top 10 · 12月3日 05:40
+rss · Reddit Viral Top 10 · 12月3日 13:54
 
-**「极简英文推文与梗图脚本」** 【梗图脚本】
-\- 格式：两格对比图 \(Before vs After\)
-\- 左图（1994 Jeep 仪表盘）：字条标着 &quot;Mechanical Nightmare&quot;
-\- 右图（ChatGPT 接管）：字条标着 &quot;Bro, cut the blue wire&quot;
+**「梗图与推文脚本」** 一图胜千言·梗图脚本：使用“分阶段对比”或“两张图其实是一回事”的格式。左边标签写着：“Human HR-speak \(2015\)”，右边标签写着：“AI Slop \(2026\)”，两边内容一模一样：‘Leveraged synergies to unlock growth.’
 
-【英文推文初稿】
-\- 推文：man literally let claude cut jeep wires to install chatgpt.
-\- 互动首评：what’s the over/under on the car exploding tomorrow?
-\- 风格：精炼、网感、反主流企业腔。
+极简英文推文初稿：
+ai only writing half of linkedin is the real shocker
 
-**标签**: `#AI`, `#ChatGPT`, `#Claude`, `#DIY`, `#Viral`
+争议性首评互动：
+Did LinkedIn have any authentic content before AI?
+
+**「社区神评槽点」** “Crazy to find out AI only writes half when all of it is shit.”（令人震惊的是 AI 居然只写了一半，毕竟所有的内容看起来都像一堆屎。）另一条高赞则吐槽：“LinkedIn was slop before AI. Everyone using the same forced inauthentic HR-cooked vernacular...”
+
+**标签**: `#AI`, `#LinkedIn`, `#Social Media`, `#Tech Culture`, `#Viral`
 
 ---
 
