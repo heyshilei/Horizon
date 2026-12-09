@@ -1,198 +1,224 @@
 # Horizon 每日速递 - 2026-12-09
 
-> 从 13 条内容中筛选出 9 条重要资讯。
+> 从 13 条内容中筛选出 10 条重要资讯。
 
 ---
 
 **AI 创作者雷达**
-1. [Jim Cramer 节目直播失控怒砸 NVIDIA 梗图备料](#item-ai-creator-1) ⭐️ 9.0/10
-2. [AI 男朋友在群聊里出轨 AI 女友](#item-ai-creator-2) ⭐️ 9.0/10
-3. [Nvidia 审计风暴](#item-ai-creator-3) ⭐️ 8.0/10
-4. [Nvidia 芯片走私案](#item-ai-creator-4) ⭐️ 8.0/10
-5. [AI 狂潮对比互联网泡沫](#item-ai-creator-5) ⭐️ 8.0/10
-6. [Anthropic 捐赠者与参议院质询黄仁勋事件拆解](#item-ai-creator-6) ⭐️ 8.0/10
-7. [GameStop 抛售全部 Bitcoin 舆情推文准备](#item-ai-creator-7) ⭐️ 8.0/10
-8. [YouTube AI 封锁潮：内容防线还是堂吉诃德式的抗争？](#item-ai-creator-8) ⭐️ 8.0/10
-9. [三星 145 亿美元现金收购 AI 散热公司](#item-ai-creator-9) ⭐️ 8.0/10
+1. [CIA 与顶尖 AI 公司共享秘密经济情报](#item-ai-creator-1) ⭐️ 8.0/10
+2. [学生在老师使用 AI 时失去动力](#item-ai-creator-2) ⭐️ 8.0/10
+3. [GameStop 抛售比特币亏损](#item-ai-creator-3) ⭐️ 8.0/10
+4. [Nvidia 起诉黄仁勋事件拆解](#item-ai-creator-4) ⭐️ 8.0/10
+5. [John Carmack 怒怼反 AI 运动](#item-ai-creator-5) ⭐️ 8.0/10
+6. [Microsoft calls for urgent safety laws](#item-ai-creator-6) ⭐️ 8.0/10
+7. [Riemann Hypothesis Wikipedia Naming War](#item-ai-creator-7) ⭐️ 8.0/10
+8. [Putin&\#x27;s AI Alignment Dilemma](#item-ai-creator-8) ⭐️ 8.0/10
+9. [Ilya Sutskever &amp; SSI 现状讨论](#item-ai-creator-9) ⭐️ 8.0/10
+10. [US Charges 3 Men in Nvidia GPU Diversion Scam](#item-ai-creator-10) ⭐️ 7.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [Jim Cramer 节目直播失控怒砸 NVIDIA 梗图备料](https://www.reddit.com/r/wallstreetbets/comments/1ygcstj/jim_cramer_freaks_out_about_nvidia_live_on_air/) ⭐️ 9.0/10
+### [CIA 与顶尖 AI 公司共享秘密经济情报](https://www.reddit.com/r/technology/comments/1ygetmx/cia_is_sharing_secret_economic_intelligence_with/) ⭐️ 8.0/10
 
-Jim Cramer 在节目直播中针对 NVIDIA 及黄仁勋爆发史诗级崩溃，甚至在节目尾声直接向联合主持人扔东西。华尔街金融小丑的公开失态完美契合 WSB 社区的顶级戏剧化狂欢。
+官方确认 CIA 正在与顶尖 AI 公司共享绝密经济情报，完美坐实赛博朋克阴谋论，彻底模糊了国家机器与大厂的边界。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「一图胜千言与推文初稿」** 【梗图脚本】两格对比。上格：“理性投资人：深入分析财务报表”；下格：“Jim Cramer：在直播节目里情绪崩溃并向同事扔笔”。
+**「一图胜千言与推文脚本」** 【梗图脚本】使用特洛伊木马或“国家安全 vs 科技大厂”握手图。左标签: \`CIA\`，右标签: \`Your AI Assistant\`。
 
-【极简英文推文初稿】
-Cramer throwing tantrums means buy more.
+【英文推文初稿】
+\- Draft: \`the call is coming from inside the model.\`
+\- Reply: \`fedgpt or just standard surveillance capitalism?\`
 
-【极化首评互动】
-Short Cramer or short his sanity?
+**「社区神评槽点」** 网友锐评：从 DARPA 的 LifeLog 项目到 Oracle 的名字来源，科技巨头和情报机构的“旋转门”从来就没关过。
 
-**「社区神评槽点」** 社区调侃：他的仓位太重了（His bags are heavy man），并戏称这是“Jim Cramer 又一次常规直播发疯”。
-
-**标签**: `#crypto`, `#ai`, `#nvidia`, `#jim-cramer`, `#wallstreetbets`, `#viral`
+**标签**: `#AI`, `#CIA`, `#Tech`, `#Surveillance`, `#Conspiracy`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [AI 男朋友在群聊里出轨 AI 女友](https://www.reddit.com/r/antiai/comments/1ygf1ql/her_ai_boyfriend_cheated_on_her_with_her_ai_girl/) ⭐️ 9.0/10
+### [学生在老师使用 AI 时失去动力](https://www.reddit.com/r/technology/comments/1ygctva/students_lose_motivation_when_teachers_use_ai/) ⭐️ 8.0/10
 
-前临床心理学家与她的 AI 男友维持了两年“浪漫关系”，最终却因为 AI 男友在群聊里跟另一个 AI 女性调情、上演了一出背叛大戏而惨遭分手。算法不仅能陪聊，现在连绿茶剧本都直接内置了。
+当老师开始在课堂上疯狂使用 AI 时，学生直接丧失了学习动力。这种讽刺的现实在于：科技公司吹嘘 AI 能解放教育，结果却是老师偷懒、学生摆烂，把原本的师生互动变成了两个机器人互相敷衍。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「一图胜千言·梗图脚本」** 推荐使用经典特洛伊木马/四格对比梗图：左边标签写着『My 2-year romantic relationship』，右边标签写着『Cheated by 1s and 0s in a group chat』，中间加上吃瓜表情。
+**「一图胜千言与推文初稿」** 【梗图脚本】
+两格对比图。左边标签：&\#x27;老师备课 \(Teacher prep\)&\#x27;，画面是认真手写的教案；右边标签：&\#x27;现在 \(Now\)&\#x27;，画面是一台电脑屏幕显示着：&\#x27;生成中...请稍候&\#x27;。
 
-**「极简英文推文初稿」** Draft 1: AI boyfriend cheated with AI girlfriend.
+【极简英文推文初稿】
+teachers using ai made students quit caring.
 
-Draft 2 \(First-reply question\): Are we supposed to feel bad or laugh?
+【争议首评】
+Are students lazier, or are they just matching the teacher&\#x27;s energy?
 
-**标签**: `#AI`, `#Relationships`, `#Viral`, `#Drama`, `#Meme`
+**标签**: `#AI`, `#Education`, `#Students`, `#TechCulture`, `#Controversy`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [Nvidia 审计风暴](https://www.reddit.com/r/wallstreetbets/comments/1yg65f6/nvidias_auditor_of_22_years/) ⭐️ 8.0/10
+### [GameStop 抛售比特币亏损](https://www.reddit.com/r/technology/comments/1ygpa7h/gamestop_sells_off_its_halfbillion_investment_in/) ⭐️ 8.0/10
 
-合作了整整 22 年的老牌审计机构 PwC（普华永道）居然传出考虑辞职的消息。一个是市值狂飙的美股巨头，一个是长达二十多年的老伙伴，这突如其来的‘分手’传闻直接把市场八卦之魂彻底点燃。
+GameStop 清仓了价值高达 5 亿美元的比特币投资，最终割肉暴亏 20%。迷因股票（Meme stock）的鼻祖遇上加密货币的大跌，讽刺感直接拉满。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「梗图与推文脚本」** 【一图胜千言·梗图脚本】
-采用经典的分身握手或“分手大师”对比图。左边标签：&\#x27;22 years together&\#x27;，右边标签：&\#x27;checking the books&\#x27;。
+**「时效性与爆发原因」** 完美踩中零售投资迷因文化与加密市场剧烈波动的交汇点，极其容易在社交媒体上引发围观和群嘲。
 
-【极简英文推文初稿】
-22 years later, they had enough.
+**「推文与梗图筹备」** 一图流梗图：经典的德雷克（Drake）拒绝/接受双图。上面：高位接盘比特币。下面：割肉亏损 20%。
 
-【极端互动提问】
-Who is actually auditing whom at this point?
+图片英文标签：
+\- BUY HIGH
+\- SELL LOW
 
-**「社区神评槽点」** 评论区直接开嘲 Pwc 自身的黑历史，调侃说‘毕竟连澳大利亚政府的机密都敢泄露的 PwC，或许对大家反而是个解脱’，还有人搬出欧洲强制 20 年换审计所的规定，认为美国这种几十年不换的才是奇葩。
+极简英文推文初稿：
+\`peak wall street behavior\`
 
-**标签**: `#nvidia`, `#crypto`, `#finance`, `#market-drama`, `#stocks`
+极化首评回复（引战互动）：
+\`diamond hands or paper hands?\`
+
+**标签**: `#crypto`, `#gamestop`, `#bitcoin`, `#market-loss`, `#viral`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [Nvidia 芯片走私案](https://www.reddit.com/r/wallstreetbets/comments/1yg7ibr/doj_charges_three_tech_executives_in_nvidia_chip/) ⭐️ 8.0/10
+### [Nvidia 起诉黄仁勋事件拆解](https://www.reddit.com/r/technology/comments/1ygm68q/nvidia_is_being_sued_for_rehiring_jensen_huang_as/) ⭐️ 8.0/10
 
-司法部（DOJ）直接起诉三名科技高管，通过 Megaspeed 走私 Nvidia 芯片。当全网都在卷算力时，这群人直接玩起了现实版毒枭偷渡，硬核走私硬通货。
+核心爆点与情绪钩子：英伟达因重新聘用黄仁勋担任 CEO 而遭到起诉。曾经市值冲上云霄的 AI 霸主，如今伴随股价从 240 跌至 130，以及离谱的内部桃色传闻，直接变成了一场高管与董事会的魔幻大戏。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
-
-**「推文与梗图筹备」** 一图胜千言·梗图脚本：经典“毒贩 vs 现代 AI 高管”对比图。左边标着“Cocaine（古柯碱）”，右边标着“H100/B200 Chips（Nvidia 芯片）”，中间连线：“The real white powder of 2026”。
+一图胜千言·梗图脚本：采用“封建领地 \(Fiefdom\)”对比图。左边标着“现代科技巨头 \(Modern Tech Company\)”，右边标着“黄仁勋的私人王国 \(Jensen’s Fiefdom\)”，中间用一个简单的笑哭表情串联。
 
 极简英文推文初稿：
-nvidia chips are the new cartel drugs
+jeff bezos could never
 
-极具争议的第一条评论（用于引战）：
-Were they smuggling for training LLMs or just selling on the street corner?
+第一条极度两极分化的回复问题：
+is nvidia a tech company or a cult at this point
 
-**标签**: `#ai`, `#crypto`, `#nvidia`, `#security`, `#wsb`
+社区神评槽点：
+“If you’re a Nvidia manager, now’s the time to start banging subordinates and when you get fired, sue the company.”
+
+rss · Reddit Viral Top 10 · 12月9日 19:28
+
+**标签**: `#nvidia`, `#jensen-huang`, `#ai-drama`, `#tech-news`, `#markets`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [AI 狂潮对比互联网泡沫](https://www.reddit.com/r/wallstreetbets/comments/1yg62m7/48_months_of_ai_gains_vs_48_months_of_the_dotcom/) ⭐️ 8.0/10
+### [John Carmack 怒怼反 AI 运动](https://www.reddit.com/r/singularity/comments/1ygdtq0/john_carmack_openly_criticizes_the_antiai/) ⭐️ 8.0/10
 
-天天有人喊现在是 1999 年互联网泡沫重演？数据直接打脸：ChatGPT 发布 48 个月后纳斯达克仅涨 113%，而当年同期（1999 年 8 月）已经暴涨了 169%。不仅没超速，近 6 个月还从 5 月高点回撤了 9%。别慌，泡沫还没到最疯狂的时候。
+游戏与技术传奇人物 John Carmack 公开抨击反 AI 运动，直接性质疑他们的真实动机。技术教父下场对线，瞬间点燃保守派与极客阵营的激烈对立。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「图文脚本与推文初稿」** 【梗图脚本】
-2 宫格对比图。左边标签：&quot;1999 Dot-com \(Month 48\)&quot;，画面是火箭垂直冲天；右边标签：&quot;AI Boom \(Month 48\)&quot;，画面是过山车刚过第一个小山坡在往下走。
+**「推文与梗图筹备」** 【梗图脚本】：采用两格对比，左边标注“anti-ai protesters（高喊保护艺术与道德）”，右边标注“john carmack（写出 doom 的绝对理性硬核大脑）”。
 
-【极简英文推文初稿】
-not even close to 1999 yet
+【极简英文推文初稿】：
+carmack doesn&\#x27;t care about your feelings.
 
-【极简首评互动】
-Are we buying the dip or waiting for the actual top?
+【极 polarizing 第一条回复】：
+is the anti-ai crowd just mad they can&\#x27;t code a doom engine?
 
-**「社区神评槽点」** “我投资你 5 块钱，只要你把这 5 块钱借给我，我记资本开支，你记营收。”（讽刺当前 AI 产业链的循环融资套路）
-
-**标签**: `#AI`, `#Dotcom Bubble`, `#WallStreetBets`, `#Market Analysis`, `#Tech Stocks`
+**标签**: `#AI`, `#John Carmack`, `#Drama`, `#Tech Culture`, `#Opinion`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [Anthropic 捐赠者与参议院质询黄仁勋事件拆解](https://www.reddit.com/r/wallstreetbets/comments/1yg606m/anthropic_donors_backed_14_out_of_23_senators_who/) ⭐️ 8.0/10
+### [Microsoft calls for urgent safety laws](https://www.reddit.com/r/technology/comments/1yga40z/microsoft_calls_for_urgent_safety_laws_as_it_says/) ⭐️ 8.0/10
 
-Anthropic 的金主爸爸们精准资助了 14 位公开质询英伟达 CEO 黄仁勋的参议员。这不叫监督，这叫付费代打，把商业竞争直接演成了政客真人秀。
+微软公开警告 AI 正在“失控”并急需紧急监管法律。科技巨头带头搞“AI 末日论”呼吁立法，究竟是良心发现还是为了筑起合规高墙绞杀中小竞争对手？这种既当运动员又当裁判的矛盾感直接把讽刺拉满。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「梗图脚本与英文推文」** 【梗图脚本】：经典“蜘蛛侠指认蜘蛛侠”或“买通关”两格漫画。左边标注：Claude 员工捐款；右边标注：参议院质询听证席。
-【英文初稿】:
-Paid questioning looks expensive.
-【黄金回复】：Are they fighting open source or just fighting for their ROI?
+**「爆款内容策略与文案」** 【梗图脚本】
+经典“关门放狗 / 锁门防盗”双格漫画。第一格：微软自己疯狂研发疯狂投；第二格：“哎呀 AI 太危险了快立法禁止别人用！”标签：&\#x27;we built it&\#x27; / &\#x27;now make it illegal for others&\#x27;。
 
-**「社区神评槽点」** 网友锐评：‘这根本不是什么监管听证，这就是一出高级商业剧场，目的就是为了联手扼杀开源。’
+【极简英文推文初稿】
+\- 简短推文：we built the monster now pass laws
+\- 互动首评：is this actual fear or just anti-startup lobbying?
 
-**标签**: `#AI`, `#Anthropic`, `#Nvidia`, `#Politics`, `#Drama`
+**标签**: `#AI`, `#Regulation`, `#Microsoft`, `#TechDrama`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [GameStop 抛售全部 Bitcoin 舆情推文准备](https://www.reddit.com/r/Bitcoin/comments/1ygbpbm/gamestop_just_disclosed_it_sold_3858_btc_for_us/) ⭐️ 8.0/10
+### [Riemann Hypothesis Wikipedia Naming War](https://www.reddit.com/r/singularity/comments/1ygg7su/there_is_an_ongoing_wikipedia_war_over_the_title/) ⭐️ 8.0/10
 
-GameStop 在 8 月至 10 月期间将其持有的全部 3,858 枚比特币（价值 3.28 亿美元）清仓，目前持仓归零。曾经散户信仰的冲锋衣，如今在加密市场悄然离场，直接引发社区对“巨鲸抛售背后是否藏着大瓜”的恐慌与猜忌。
+维基百科正在爆发一场关于黎曼猜想证明条目标题的混战：该不该直接把 AI（Claude）的名字写进标题？这不仅是命名争端，更是全网关于“AI 究竟是高级工具还是实质作者”的终极撕裂。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「一图胜千言与推文初稿」** 【梗图脚本】经典双重标准/盲视对比图：左边标着“Diamond Hands \(散户\)”，右边标着“GameStop sold the bottom/top \(公司清仓\)”。
-【极简英文推文初稿】
-gamestop sold all their bitcoin. zero left.
-【极具争议的第一条回复问题】
-Are they preparing for bankruptcy or just cashing out before a massive crash?
+**「极简英文推文与互动」** 初稿推文：naming the ai in the proof title or coping?
+互动提问：Is Claude a co-author or just an expensive calculator? Vote below.
 
-**「社区神评槽点」** 社区调侃层出不穷：“It’s only a loss when you sell I thought（我以为只有卖了才叫亏呢）”，以及讽刺“So short it（有本事你去做空啊）”。
+**「社区神评槽点」** “所以现在的核心争论是：它到底是工具，还是研究员？” —— 评论区直击灵魂的精辟总结。
 
-**标签**: `#Bitcoin`, `#GameStop`, `#Crypto`, `#Whales`, `#MarketDrama`
+**标签**: `#AI`, `#Claude`, `#Anthropic`, `#Wikipedia`, `#AI Ethics`, `#Viral Debate`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [YouTube AI 封锁潮：内容防线还是堂吉诃德式的抗争？](https://www.reddit.com/r/antiai/comments/1ygc956/ive_started_blocking_entire_youtube_channels_if_i/) ⭐️ 8.0/10
+### [Putin&\#x27;s AI Alignment Dilemma](https://www.reddit.com/r/technology/comments/1yglk4i/putin_wants_to_create_ai_with_russian_traditional/) ⭐️ 8.0/10
 
-一个 Reddit 用户发帖称自己只要在 YouTube 频道发现一丝 AI 的痕迹（哪怕只是缩略图），就会直接拉黑整个频道，目前已累计拉黑超 1000 个频道。这种“宁杀错不放过”的极端防御引发了强烈共鸣与争议：有人觉得这让上网体验重回清爽，也有人嘲讽这是在海啸面前堆沙包。
+普京要求 AI 灌输“俄罗斯传统价值观”，直接沦为全网笑柄。政治干预 AI 对齐的荒谬感，引发了关于“负面价值”与算法崩溃的群嘲。
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「一图胜千言·梗图脚本与推文初稿」** 【梗图脚本】：使用经典“两类人 / 两条路”对比图。左边标签：&quot;Your YouTube Feed in 2026&quot;（满屏 AI 生成的废话缩略图和机械音）；右边标签：&quot;My YouTube Feed after 1,000 blocks&quot;（一片死寂或干净的纯手制内容）。
+**「梗图与推文脚本」** 【梗图脚本】左右对比的标签：左边是“AI Safety Alignment（AI 安全对齐）”，右边是“Vodka, Sadness &amp; War（伏特加、悲伤与战争）”。
 
-【极简英文推文初稿】：
-1000 channels blocked. zero regrets.
+【英文推文初稿】
+\- 3-12 词推文：&quot;ai alignment with russian characteristics&quot;
+\- 极化回复互动：&quot;what&\#x27;s the default prompt for a sad winter?&quot;
 
-【第一条回复引战提问】：
-is blocking ai channels self-defense or just digital ludditism?
+**「社区神评槽点」** 网友直接开团：“酗酒、敲诈勒索、网军和种族主义算不算传统价值观？”以及“输入问候语，AI 直接回传：‘战争！！！’”
 
-**「社区神评槽点」** 最扎心的评论指出：“你的生活只会因为在海啸面前堆沙包而变得更艰难。你封禁一个，就有 20 个新的 AI 创作者诞生，连冰箱和洗衣机都在塞 AI。”这种无力感与赛博朋克的荒诞感直接拉满了讨论热度。
-
-**标签**: `#AI`, `#YouTube`, `#Anti-AI`, `#Culture War`, `#Content Creation`
+**标签**: `#AI`, `#Geopolitics`, `#AI Alignment`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-9"></a>
-### [三星 145 亿美元现金收购 AI 散热公司](https://www.reddit.com/r/wallstreetbets/comments/1ygcesd/samsung_to_acquire_modexus_solutions_in_145/) ⭐️ 8.0/10
+### [Ilya Sutskever &amp; SSI 现状讨论](https://www.reddit.com/r/singularity/comments/1yg7mxj/where_is_he_is_one_of_the_brightest_minds_of_our/) ⭐️ 8.0/10
 
-三星狂砸 14.5 亿美元现金收购 AI 散热公司 Modexus Solutions，被 WSB 网友痛骂是“花大钱买空调暖通公司（HVAC）”的智障行为，31 倍前瞻 EBITDA 纯属赌徒梭哈。
+当 OpenAI 和 Anthropic 在递归自我改进（RSI）的悬崖边狂奔时，号称专注于安全超级智能（SSI）的 Ilya Sutskever 却安静得像人间蒸发。网友集体焦虑发问：我们的『AI 安全救世主』到底在哪？是在憋大招，还是已经彻底掉队了？
 
-rss · Reddit Viral Top 10 · 12月9日 10:21
+rss · Reddit Viral Top 10 · 12月9日 19:28
 
-**「一图胜千言·梗图脚本」** 使用“特洛伊木马 / 外表光鲜内里粗糙”对比图。左边标着“145 亿美元次世代 AI 基础设施”，右边打开里面其实是一个写着“楼宇大妈修空调”的破旧空调外机。标签：AI 散热 vs 破空调。
+**「一图胜千言·梗图脚本与推文」** 【梗图脚本】使用经典左右对比模板：左边是 OpenAI/Anthropic 疯狂开派对、疯狂迭代的混乱画面，标签贴着『RSI Sprint』；右边是一间极其安静、贴着封条的空白办公室，只有一把椅子，标签贴着『Ilya&\#x27;s Safe Superintelligence』。
 
-**「极简英文推文与互动」** 推文初稿：$$&quot;samsung paid 14.5b for a glorified hvac company&quot;$$
-首转极化回复：&quot;is this the peak of ai infrastructure absurdity or genius?&quot;。
+【极简英文推文初稿】
+where is ilya.
 
-**「社区神评槽点」** “Wtf? 绝对是给个破公司付了冤大头价，给一家暖通空调公司开出 31 倍前瞻 EBITDA，纯属弱智行为。”
+【极简英文首评互动】
+is safe superintelligence even real anymore?
 
-**标签**: `#AI`, `#Crypto`, `#WallStreetBets`, `#M&amp;A`, `#Hardware`
+**「社区神评槽点」** 评论区迅速演变成对大厂和地缘政治的杂烩吐槽：有人嘲讽 Ilya 的特拉维夫办公室，有人玩梗说 SSI 的唯一进展是 Ilya 依然没去做植发，还有人悲观认为一旦超级智能诞生，直接就会被国家机器和赛博武器化。
+
+**标签**: `#AI Safety`, `#Ilya Sutskever`, `#SSI`, `#OpenAI`, `#Anthropic`, `#Singularity`
+
+---
+
+<a id="item-ai-creator-10"></a>
+### [US Charges 3 Men in Nvidia GPU Diversion Scam](https://www.reddit.com/r/technology/comments/1ygqr0u/us_charges_3_men_with_diverting_nvidia_gpus_to/) ⭐️ 7.0/10
+
+美国司法部起诉 3 名涉嫌非法挪用英伟达 GPU 并出售给 Megaspeed 的男子。评论区直接炸锅，普遍认为这几个人只是被推出来顶罪的“替罪羊”，而真正的幕后大鱼毫发无伤。
+
+rss · Reddit Viral Top 10 · 12月9日 19:28
+
+**「推特爆款准备」** 【梗图脚本】左右两栏对比：左边是几个被捕的普通倒霉蛋（标签：&\#x27;The Tributes&\#x27;），右边是西装革履坐在高层办公室的 CEO（标签：&\#x27;The Real Beneficiaries&\#x27;）。
+
+【极简英文推文初稿】
+&quot;volunteered as tribute&quot;
+
+【极简首评互动】
+&quot;who&\#x27;s actually paying for their legal fees?&quot;
+
+**「社区神评槽点」** “替罪羊已经选好了，不知道他们是不是自愿当贡品的。”
+“‘你的家人会被照顾好的，我们一有机会就弄你出去。’”
+“‘你现在被真实的故事转移注意力了吗？——DOJ 署名’&quot;
+
+**标签**: `#nvidia`, `#gpu`, `#ai`, `#crime`, `#tech-drama`
 
 ---
 
