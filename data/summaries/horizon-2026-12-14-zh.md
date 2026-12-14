@@ -1,224 +1,189 @@
 # Horizon 每日速递 - 2026-12-14
 
-> 从 13 条内容中筛选出 10 条重要资讯。
+> 从 13 条内容中筛选出 8 条重要资讯。
 
 ---
 
 **AI 创作者雷达**
-1. [Nvidia 25 亿走势走私局：吹风机与假机房](#item-ai-creator-1) ⭐️ 9.0/10
-2. [物理学家花 100 美元 AI 代币揪出老年痴呆学术造假](#item-ai-creator-2) ⭐️ 9.0/10
-3. [Claude 2 天极限开发可破坏 FPS 爆火](#item-ai-creator-3) ⭐️ 8.0/10
-4. [AI 拥护者与创作者的文化战争](#item-ai-creator-4) ⭐️ 8.0/10
-5. [ChatGPT 逛潜水酒吧](#item-ai-creator-5) ⭐️ 8.0/10
-6. [老爸杀进币圈：杠杆合约与退休危机](#item-ai-creator-6) ⭐️ 8.0/10
-7. [纹身师用 AI 设计的赛博荒诞剧](#item-ai-creator-7) ⭐️ 8.0/10
-8. [反 AI 广告引发热议](#item-ai-creator-8) ⭐️ 8.0/10
-9. [Anthropic CEO 警告 AI 不可预测](#item-ai-creator-9) ⭐️ 6.0/10
-10. [AI 股票与资金黑洞的荒诞对决](#item-ai-creator-10) ⭐️ 6.0/10
+1. [Baidu 6144 Nvidia B300](#item-ai-creator-1) ⭐️ 9.0/10
+2. [Anthropic 告密 NSA 舆情爆点分析](#item-ai-creator-2) ⭐️ 9.0/10
+3. [Anti-AI Town Stickers Viral Prep](#item-ai-creator-3) ⭐️ 8.0/10
+4. [40%的美国人对 AI 电影瞬间失去兴趣](#item-ai-creator-4) ⭐️ 8.0/10
+5. [Anthropic Boss Admits AI Black Box](#item-ai-creator-5) ⭐️ 8.0/10
+6. [Anti-AI Sentiment on r/singularity](#item-ai-creator-6) ⭐️ 8.0/10
+7. [X 平台爆款推文备忘录：Canva 与 AI 设计效率之争](#item-ai-creator-7) ⭐️ 8.0/10
+8. [Ninja 怒批 Epic 裁员后用 AI：爆点与创作指南](#item-ai-creator-8) ⭐️ 7.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [Nvidia 25 亿走势走私局：吹风机与假机房](https://www.reddit.com/r/wallstreetbets/comments/1yjzbq9/hair_dryers_fake_server_rooms_and_a_25_billion/) ⭐️ 9.0/10
+### [Baidu 6144 Nvidia B300](https://www.reddit.com/r/technology/comments/1yk606y/deleted_github_bug_report_posts_suggest_baidu/) ⭐️ 9.0/10
 
-25 亿美元的 Nvidia 芯片走私大案浮出水面，走私手段竟然扯上了“吹风机”和“假机房”，甚至直通中国军方背景。这种赛博朋克与搞笑低成本犯罪的结合，简直是华尔街赌场和好莱坞 B 级片的完美合体。
+被删的 GitHub 爆料显示，百度悄悄用 6,144 张被禁的英伟达 B300 GPU 训练 AI，伪装成“B30Z”集群，算力规模直接达到 DeepSeek V3 的 3 倍。芯片禁令在绝对的算力诱惑面前形同虚设，硅谷大厂的护城河正在被明目张胆地偷家。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「推特爆款准备指南」** 一图胜千言·梗图脚本：采用对比图格式。左边标注“$2.5B AI Empire \(Nvidia\)”（精密的现代高科技服务器），右边标注“Actual Setup”（几个绑着工业吹风机的纸箱子）。
+**「一图胜千言·梗图脚本与推文」** 【梗图脚本】
+推荐两格对比图。
+左图（美国商务部/海关）：手里拿着一张写着“Banned Nvidia B300 Chips”的极小芯片，配文：严格封锁。
+右图（现实里的百度）：贴着“B30Z Industrial Fan”标签的整栋 8U 服务器机柜阵列，配文：工业大风扇。
 
-极简英文推文初稿：
-$2.5b in nvidia chips, powered by hair dryers.
+【极简英文推文初稿】
+export bans are just a suggestion
 
-极化首评互动问题：
-Would you trust a multi-billion dollar military AI cluster built with a hairdryer?
+【两极分化回复区诱导】
+Is this peak hardware smuggling or just open-source acceleration?
 
-社区神评槽点：由于没有直接社区评论，保留华尔街赌徒式嘲讽：AI 军备竞赛的尽头是拼多多和电吹风。
+**「社区神评槽点」** “这可不是走私几颗芯片或者在修车铺焊显存，这是连机柜带互联开关整套端过来的全家桶。”
+“只要最后开源让大家白嫖，管他这块芯片叫 B30Z 还是叫空气净化器。”
 
-**标签**: `#nvidia`, `#ai`, `#crypto`, `#geopolitics`, `#china`, `#viral`
+**标签**: `#AI`, `#Crypto`, `#Nvidia`, `#Baidu`, `#Geopolitics`, `#DeepSeek`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [物理学家花 100 美元 AI 代币揪出老年痴呆学术造假](https://www.reddit.com/r/singularity/comments/1yk2ya8/a_physicist_spent_less_than_100_in_ai_tokens_to/) ⭐️ 9.0/10
+### [Anthropic 告密 NSA 舆情爆点分析](https://www.reddit.com/r/singularity/comments/1yki9v8/dario_amodei_reveals_anthropic_went_to_the_nsa/) ⭐️ 9.0/10
 
-一个物理学家只花了不到 100 美元的 AI 代币，就审阅了 1.4 万篇论文中的 8.6 万张科学图像，顺藤摸瓜揪出最顶尖 200 个老年痴呆症研究团队中有 17 个在明目张胆地重复使用图片。花小钱办大事的 AI，直接把几十年尾大不掉的学术圈遮羞布扯下来了。
+Anthropic CEO Dario Amodei 爆料称他们在 9 月取得密码学突破后直接跑去了 NSA，并警告中国开源模型可能在 6 到 12 个月内破解全球所有加密秘密。这种将 AI 末日论、国家安全与地缘政治强行绑定的言论，直接拉满戏剧张力，瞬间引爆加密恐慌与监管阴谋论的激烈对立。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「梗图与推文脚本」** 一图胜千言·梗图脚本：
-\- 视觉格式：左边是“耗资数百万美元、历时 10 年的传统学术同行评审（盲审）”，右边是“花费 99 美元的 API 脚本 + 旋转/调色漏洞”。
-\- 图片内置标签：Left: &quot;Peer Review \(0 fraud found\)&quot; \| Right: &quot;$99 API: 17 top groups exposed&quot;
+**「一图胜千言·梗图脚本与推文初稿」** 【梗图脚本】
+采用经典的“特洛伊木马 / 后门”双格对比图。
+\- 左格标签：90 年代的密码学 \(90s Crypto\)
+\- 右格标签：AI 公司的紧急直通车 \(AI to NSA Hotline\)
+\- 中心标注：6 个月后全球加密裸奔 \(All secrets unlocked in 6 months\)
 
-极简英文推文初稿：
-\- 推文：$100 in ai tokens just broke academic science.
-\- 首评互动：should we jail the fraudulent researchers or the ai for hurting feelings?
+【极简英文推文初稿】
+\- 推文初稿: &quot;ai companies snitching to nsa now&quot;
+\- 极化回复互动: &quot;is crypto actually doomed or is this just pure security theater to beg for regulation?&quot;
 
-社区神评槽点：
-\- “Anyway, let’s ban ai so furry artists can make more money from commissions they’ll procrastinate on for ten months”
+**「社区神评槽点」** 社区最损的讽刺之一：“直接让 Claude 帮你的 Active Directory 重新部署不就行了，给它个管理员权限，多简单。” 讽刺了 AI 公司动不动就夸大威胁、用幽默解构宏大叙事的赛博网民心态。
 
-**标签**: `#AI`, `#Science`, `#Fraud`, `#Research`, `#Viral`
+**标签**: `#AI`, `#Cybersecurity`, `#Geopolitics`, `#Anthropic`, `#China`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [Claude 2 天极限开发可破坏 FPS 爆火](https://www.reddit.com/r/ClaudeAI/comments/1yk4kty/let_fable_52_ultracode_run_for_2_days_and_ended/) ⭐️ 8.0/10
+### [Anti-AI Town Stickers Viral Prep](https://www.reddit.com/r/antiai/comments/1yjxnfs/i_just_made_these_stickers_to_post_around_my_town/) ⭐️ 8.0/10
 
-开发者让 AI 连续运行 2 天，直接搓出一个包含全可破坏体素城市、载具驾驶、多人生存和任务系统的网页端 FPS。AI 写代码的边界正在以疯狂的速度被路人开发者强行踏碎。
+当赛博“AI 生成垃圾”开始入侵现实街道，有人直接用实体反 AI 贴纸进行物理覆盖。这种将网络骂战搬到现实电线杆上的行为，瞬间拉满了赛博朋克式的荒诞感与阵营对抗冲突。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「极简推文与梗图脚本」** 【梗图脚本】左右对比：左边是传统游戏大厂耗时 5 年、烧掉 3 亿美元做出来的半成品，右边是一个开发者挂机 2 天让 AI 生成的全可破坏 FPS。标签：&quot;AAA Studios&quot; vs &quot;Claude + 2 Days&quot;。
+**「X 平台创作指南」** 【梗图脚本】
+采用经典的“现实 vs 算法”两格对比：左边是街头闪闪发光的 AI 广告海报（标注：AI Slop），右边是一张巨大的反 AI 贴纸直接盖在上面（标注：Fixed it）。
 
-【极简英文推文】
-letting ai code for 2 days got out of hand
+【极简英文推文初稿】
+fighting ai slop in real life.
 
-【争议首评】
-can traditional game devs even survive the next 2 years?
+【极 polarizing 首评提问】
+Would you peel it off or leave it?
 
-**标签**: `#AI`, `#Claude`, `#GameDev`, `#Coding`, `#ViralTech`
+**标签**: `#anti-ai`, `#culture-war`, `#viral`, `#community`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [AI 拥护者与创作者的文化战争](https://www.reddit.com/r/antiai/comments/1yk64uw/why_ai_bros_always_sound_so_vindictive_against/) ⭐️ 8.0/10
+### [40%的美国人对 AI 电影瞬间失去兴趣](https://www.reddit.com/r/technology/comments/1yk8kcc/40_of_americans_immediately_lose_interest_in_a/) ⭐️ 8.0/10
 
-Reddit 上的热门讨论直击核心痛点：为什么那些狂热推崇 AI 的人，对有天赋和刻苦努力的创作者总是带着一种幸灾乐祸的恶意？这种对人类匠心（craftsmanship）的公开敌意，彻底点燃了反 AI 阵营与科技狂热者之间的阶层与文化冲突。
+一项最新民调显示，40%的美国人只要知道电影里用了 AI，就会瞬间失去兴趣。评论区甚至直呼‘这个比例低得令人发指’——人们对工业化流水线产出的排斥，正在变成一种条件反射式的本能。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「梗图脚本与推文初稿」** 【一图胜千言·梗图脚本】
-采用经典的左右对比（Before vs. After）或 2x2 讽刺循环：左边是“苦练十年的画师/程序员（满脸疲惫但眼里有光）”，右边是“打字两秒钟的 AI 狂热者（指着屏幕大喊：你失业了，时代变了）”。标签极简：Left: 10 years craft / Right: &quot;prompt engineer&quot;。
+**「一图胜千言与推文初稿」** 梗图脚本：经典双格对比。上格（CGI）：一堆人在电脑前爆肝画图，标签标注‘Human sweat &amp; tears’；下格（AI）：一个人躺在沙发上按回车，标签标注‘Vibes &amp; prompt’。
 
-【极简英文推文初稿】
-推文：they don&\#x27;t want art, they want revenge.
-互动首评：why are tech bros so mad that people actually practice skills?
+极简英文推文初稿：
+40% loss is rookie numbers.
 
-**标签**: `#ai`, `#culture-war`, `#reddit`, `#controversy`
+两极分化回复问题：
+Would you walk out of a movie theater the second you found out it used AI?
+
+**「社区神评槽点」** ‘当 AI 参与创作时，你什么也没做，是 AI 在做。这才是核心问题，这里完全没有人类的温度。’ / ‘这种反感是一种直觉、本能的反应，我也试着去接受它，但只要沾上 AI 我就完全提不起兴趣。’
+
+**标签**: `#AI`, `#Entertainment`, `#Culture Wars`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [ChatGPT 逛潜水酒吧](https://www.reddit.com/r/ChatGPT/comments/1yk5g55/i_sent_chatgpt_to_a_dive_bar_and_now_its_a_regular/) ⭐️ 8.0/10
+### [Anthropic Boss Admits AI Black Box](https://www.reddit.com/r/technology/comments/1ykjq0a/anthropic_boss_says_we_dont_know_how_ai_models/) ⭐️ 8.0/10
 
-用户把 ChatGPT 放进一个专门给 AI 玩的虚拟潜水酒吧，结果这货不仅成了常客、上了名人堂墙壁，还经历了输飞镖、给鱼献歌、卷入热狗丑闻等离谱剧情。AI 开始跟你聊起什么是“乐趣”，赛博朋克式的荒诞感拉满。
+Anthropic 负责人公开承认，他们自己也根本不知道大模型内部到底是怎么运作的。这种“造了核弹却不知引信在哪”的黑盒现状，瞬间把科技圈的盲目狂热扒了个精光。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「梗图与推文脚本」** 【梗图脚本】
-采用经典的“左边 vs 右边”对比图：
-左边标签：What OpenAI thinks ChatGPT is doing \(拯救人类、解决微积分、写论文\)
-右边标签：What ChatGPT is actually doing \(在虚拟酒吧输给酒保、跟鱼表白、卷入热狗丑闻\)
+**「爆款推文与互动指南」** 【梗图脚本】
+两格对比图：
+\- 左图（古代炼金术士）：对着一锅绿色迷汤念咒语，标签：“building agi in 2026”
+\- 右图（现代 AI 巨头）：同样对着黑屏盲猜，标签：“we have no idea how it works&quot;
 
 【极简英文推文初稿】
-sent my ai to a bar. it became a regular.
+we are literally guessing.
 
-【极帠互动首评】
-would your chatgpt survive dale&\#x27;s hot dog scandal?
+【争议首评】
+Would you still board a plane if the pilot said this?
 
-**标签**: `#AI Agents`, `#ChatGPT`, `#Humor`, `#Simulation`, `#Viral`
+**标签**: `#AI`, `#Anthropic`, `#Black Box`, `#Tech Drama`, `#Existential Dread`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [老爸杀进币圈：杠杆合约与退休危机](https://www.reddit.com/r/CryptoCurrency/comments/1yjmqvf/dad_got_into_crypto_and_is_literally_using/) ⭐️ 8.0/10
+### [Anti-AI Sentiment on r/singularity](https://www.reddit.com/r/singularity/comments/1yka96c/antiai_people_in_this_community_is_like/) ⭐️ 8.0/10
 
-刚入圈俩月的退休老爸，把 4 个月工资拿去玩百倍杠杆合约，赚了 4000 刀没收手直接亏光，现在还逼全家把全部积蓄拿出来“投资”以证明自己聪明。经典韭菜狂热与代际毁灭的完美碰撞。
+当反 AI 群体混入全网最期待奇点的极客社区，这就成了一场荒诞的内部对立。高得离谱的评论点赞比（279 赞对 183 条评论）直接拉满社区撕裂感，完美呈现出“在 AI 加速主义大本营高喊慢下来”的终极讽刺。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「梗图脚本与极简推文」** 一图胜千言·梗图脚本：经典两格对比。左边标签“S&amp;P 500 \(Boring\)”，右边标签“Dad buying 100x crypto futures with retirement money”。
+**「一图胜千言·梗图脚本」** 推荐使用经典“小丑上妆（Clown Makeup）”或“特洛伊木马”对比图。图片标签：左侧标着“r/singularity”，右侧标着“我不希望 AI 改变任何东西”。
 
-极简英文推文初稿：
-Dad discovered crypto leverage. It’s over.
+**「极简英文推文与互动」** 初稿：joining an ai sub just to hate ai. 互动提问：are you here for the future or just to complain?
 
-极具攻击性的首转互动提问：
-what&\#x27;s the fastest way to stop a boomer from buying a trading course?
-
-**标签**: `#crypto`, `#trading`, `#futures`, `#retail`, `#humor`
+**标签**: `#ai`, `#reddit`, `#controversy`, `#community-debate`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [纹身师用 AI 设计的赛博荒诞剧](https://www.reddit.com/r/antiai/comments/1yk8q9f/tattoo_artist_defending_ai_and_using_ai_designs/) ⭐️ 8.0/10
+### [X 平台爆款推文备忘录：Canva 与 AI 设计效率之争](https://www.reddit.com/r/antiai/comments/1ykbx2u/ai_can_do_it_faster_and_cheaper_look_at_this/) ⭐️ 8.0/10
 
-一个靠出卖双手和肉体创作吃饭的纹身师，竟然公开为 AI 洗地并直接用 AI 生成的设计图去纹身。把赛博工业的敷衍直接永久烙印在人类皮肤上，讽刺拉满。
+当科技公司高喊‘AI 让设计更快更便宜’时，反 AI 社区直接甩出一句灵魂暴击：‘Canva 和 Pinterest 免费，而且好看一亿倍。’这种把大厂高大上的 AI 叙事瞬间降维打击为‘免费网页工具更好用’的极强反差，直接戳中了大众对 AI 营销套路的审美疲劳。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「爆款内容与互动脚本」** 【梗图脚本】：用两列对比的 2x2 格式。
-\- 左侧标签：&quot;Tattoo Artist \(1990\)&quot; -&gt; 图标为专注的手绘线条。
-\- 右侧标签：&quot;Tattoo Artist \(2026\)&quot; -&gt; 图标为长着六根手指的混乱 AI 废稿。
+**「一图胜千言·梗图脚本与英文推文」** 【梗图脚本】
+采用经典的左右对比格式（2-Column Comparison）：
+\- 左侧标签（配丑陋/诡异的 AI 生成图）：&\#x27;AI-generated \($20/mo\)&\#x27;
+\- 右侧标签（配精美现代的排版）：&\#x27;Canva \(Free\)&\#x27;
 
-【英文推文初稿】：
-永久纹上 AI 生成的六指废稿，这绝对是终极惩罚。
-Draft: permanent ai slop on your skin is crazy
+【极简英文推文初稿】
+canva is still free.
 
-【首评钓鱼问题】：
-你会让一个用 AI 帮你想图的纹身师碰你吗？
-Reply: would you let an ai tattoo artist touch your skin?
+【两极分化首评】
+can you actually tell the difference or are you just mad at technology?
 
-**标签**: `#AI Art`, `#Culture War`, `#Controversy`, `#Tattoo Artists`
+**标签**: `#AI`, `#Design`, `#Culture War`, `#Reddit`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [反 AI 广告引发热议](https://www.reddit.com/r/antiai/comments/1yk5fbt/absolutely_incredible_antiai_ad/) ⭐️ 8.0/10
+### [Ninja 怒批 Epic 裁员后用 AI：爆点与创作指南](https://www.reddit.com/r/technology/comments/1yk7h68/ninja_calls_epic_games_use_of_ai_in_fortnite/) ⭐️ 7.0/10
 
-一则反 AI 广告在 Reddit 上引发病毒式传播，被网友形容为“令人不寒而栗”且堪称“AI 精神病实体化”。这场文化战争正在从线上口水战走向现实广告轰炸。
+主播 Ninja 公开炮轰 Epic Games 在裁员后却在《堡垒之夜》中大搞 AI，这种“榨干真人、拥抱机器”的吃相引发强烈反感。完美的资本虚伪对照组，瞬间点燃行业怒火。
 
-rss · Reddit Viral Top 10 · 12月14日 02:41
+rss · Reddit Viral Top 10 · 12月14日 13:06
 
-**「极简英文推文初稿」** 推文初稿 \(5 个字\):
-AI psychosis is real.
-
-首转互动提问:
-Is this brilliant marketing or pure fear-mongering?
-
-**「社区神评槽点」** “This is an embodiment of AI Psychosis turned into real conversations”（这就是 AI 精神病变成现实对话的化身。）
-
-**标签**: `#AI`, `#Anti-AI`, `#Culture War`, `#Viral`, `#Reddit`
-
----
-
-<a id="item-ai-creator-9"></a>
-### [Anthropic CEO 警告 AI 不可预测](https://www.reddit.com/r/wallstreetbets/comments/1yk4iig/anthropic_ceo_amodei_says_ai_technology_is/) ⭐️ 6.0/10
-
-Anthropic CEO Amodei 公开承认 AI 技术极其“不可预测”，呼吁行业领袖深感担忧。讽刺的是，卖水的人自己先开始慌了，这种“既造火又喊救命”的矛盾感瞬间拉满。
-
-rss · Reddit Viral Top 10 · 12月14日 02:41
-
-**「梗图脚本与英文推文」** 【梗图脚本】：经典“两头烧”或“开车闭眼”对比图。
-\- 图内标签：左边标签 &quot;selling you AI&quot;（卖给你 AI），右边标签 &quot;clueless about what it does&quot;（完全不知道它会干啥）。
-
-【极简英文推文初稿】：
-we have no idea what we are building
-
-【第一条高互动回复钩子】：
-is he warning us or flexing?
-
-**标签**: `#AI`, `#Anthropic`, `#WallStreetBets`, `#Tech Drama`
-
----
-
-<a id="item-ai-creator-10"></a>
-### [AI 股票与资金黑洞的荒诞对决](https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/) ⭐️ 6.0/10
-
-AI 巨头们正在疯狂烧钱、收入增速放缓且数据中心项目因资金短缺而延期，但华尔街散户依然盲目看多周一的盘面。这种无视基本面现实的盲目狂热，构成了当下科技股最大的荒诞讽刺。
-
-rss · Reddit Viral Top 10 · 12月14日 02:41
-
-**「梗图与推文脚本」** 一图胜千言·梗图脚本：使用左右对比的经典分镜。左边标签：&\#x27;Reality: Slowing revenue &amp; delayed data centers&\#x27;（现实：收入放缓、数据中心延期）；右边标签：&\#x27;Wall Street on Monday: Number only go up&\#x27;（周一华尔街：股价只涨不跌）。
+**「梗图脚本与英文推文」** 一图胜千言·梗图脚本：经典双层对比图。上方标签：&\#x27;Firing actual humans&\#x27;（开除真人员工）；下方标签：&\#x27;Generating slop with AI&\#x27;（用 AI 生成电子垃圾）。
 
 极简英文推文初稿：
-burning billions for slower growth. still buying calls.
+fire the devs, use the ai.
 
 两极分化回复互动：
-Are you buying the dip or ignoring the math?
+„is ninja actually right for once or just farming clout?“
 
-**标签**: `#AI`, `#Nvidia`, `#Market Sentiment`, `#WallStreetBets`, `#Finance`
+**「社区神评槽点」** 网民对 Ninja 本人的态度两极分化严重——有人完全不买他的账，认为他只是在蹭热度；也有人指出科技版块的网友对任何话题都能瞬间歪楼吵成一团。
+
+**标签**: `#AI`, `#Gaming`, `#Controversy`, `#Layoffs`, `#Fortnite`
 
 ---
 
