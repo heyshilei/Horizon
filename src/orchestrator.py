@@ -18,7 +18,7 @@ from .storage.manager import StorageManager, safe_output_path
 from .services.email import EmailManager
 from .services.webhook import WebhookNotifier
 from .services.wechat import WeChatNotifier
-from .scrapers.base import BaseScraper
+from .scrapers.base import URL_IS_FALLBACK_KEY, BaseScraper
 from .scrapers.github import GitHubScraper
 from .scrapers.hackernews import HackerNewsScraper
 from .scrapers.rss import RSSScraper
@@ -620,6 +620,28 @@ class HorizonOrchestrator:
             return meta["domain"]
         return item.author or "unknown"
 
+    @staticmethod
+    def _merge_content(primary: ContentItem, dup: ContentItem) -> None:
+        """Merge a duplicate's content into the primary item.
+
+        Source text goes before the primary's community comments so later
+        stages still read it as source content.
+        """
+        primary_parts = split_content(primary.content)
+        dup_parts = split_content(dup.content)
+        header = f"--- From {dup.source_type.value} ---"
+        main = primary_parts.main
+        if dup_parts.main and dup_parts.main not in main:
+            main = f"{main}\n\n{header}\n{dup_parts.main}" if main else f"{header}\n{dup_parts.main}"
+        comments = primary_parts.comments
+        if dup_parts.comments and dup_parts.comments not in comments:
+            labeled = f"{header}\n{dup_parts.comments}"
+            comments = f"{comments}\n\n{labeled}" if comments else labeled
+        merged = main
+        if comments:
+            merged = f"{main}\n\n{COMMENTS_MARKER}\n{comments}"
+        primary.content = merged or primary.content
+
     def merge_cross_source_duplicates(self, items: List[ContentItem]) -> List[ContentItem]:
         """Merge items that point to the same URL from different sources.
 
@@ -635,7 +657,12 @@ class HorizonOrchestrator:
         """
         # Group by normalized URL
         url_groups: Dict[tuple[object, ...], List[ContentItem]] = {}
-        for item in items:
+        for position, item in enumerate(items):
+            if item.metadata.get(URL_IS_FALLBACK_KEY):
+                # The URL is a stand-in (e.g. the feed URL of a link-less RSS
+                # entry), so equal URLs do not mean equal content.
+                url_groups[("fallback-url", position)] = [item]
+                continue
             if isinstance(item.profile, list):
                 requested_profile: object = tuple(
                     profile_id.strip() for profile_id in item.profile
@@ -666,9 +693,8 @@ class HorizonOrchestrator:
                         primary.metadata[mk] = mv
 
                 # Append content (e.g., comments from another source)
-                if item is not primary and item.content:
-                    if primary.content and item.content not in primary.content:
-                        primary.content = (primary.content or "") + f"\n\n--- From {item.source_type.value} ---\n" + item.content
+                if item is not primary:
+                    self._merge_content(primary, item)
 
             primary.metadata["merged_sources"] = all_sources
             merged.append(primary)
@@ -773,22 +799,7 @@ class HorizonOrchestrator:
                 if dup_idx == primary_idx:
                     continue
                 dup = items[dup_idx]
-                # Merge the duplicate's source text before the primary's community
-                # comments so later stages still read it as source content
-                primary_parts = split_content(primary.content)
-                dup_parts = split_content(dup.content)
-                header = f"--- From {dup.source_type.value} ---"
-                main = primary_parts.main
-                if dup_parts.main and dup_parts.main not in main:
-                    main = f"{main}\n\n{header}\n{dup_parts.main}" if main else f"{header}\n{dup_parts.main}"
-                comments = primary_parts.comments
-                if dup_parts.comments and dup_parts.comments not in comments:
-                    labeled = f"{header}\n{dup_parts.comments}"
-                    comments = f"{comments}\n\n{labeled}" if comments else labeled
-                merged = main
-                if comments:
-                    merged = f"{main}\n\n{COMMENTS_MARKER}\n{comments}"
-                primary.content = merged or primary.content
+                self._merge_content(primary, dup)
                 if log:
                     self.console.print(
                         f"   [dim]dedup: keep [{primary_idx}] {primary.title}[/dim]\n"
