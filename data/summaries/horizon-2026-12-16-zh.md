@@ -5,198 +5,195 @@
 ---
 
 **AI 创作者雷达**
-1. [Nvidia 股价腰斩爆点准备](#item-ai-creator-1) ⭐️ 8.0/10
-2. [Jack Clark: 2027 will feel 10x faster](#item-ai-creator-2) ⭐️ 8.0/10
-3. [WSB 撤回 Nvidia 股票推荐](#item-ai-creator-3) ⭐️ 8.0/10
-4. [美股大跌与英伟达重挫](#item-ai-creator-4) ⭐️ 8.0/10
-5. [Nah we are cooked](#item-ai-creator-5) ⭐️ 8.0/10
-6. [Anthropic 高估值引发 WSB 质疑](#item-ai-creator-6) ⭐️ 8.0/10
-7. [r/antiai 热门贴：AI 治愈癌症还是毒害研究](#item-ai-creator-7) ⭐️ 8.0/10
-8. [Michael Saylor Bitcoin On Sale](#item-ai-creator-8) ⭐️ 8.0/10
-9. [Goldman Sachs ANT IPO Price Target Controversy](#item-ai-creator-9) ⭐️ 8.0/10
+1. [Nvidia 市值腰斩](#item-ai-creator-1) ⭐️ 8.0/10
+2. [ChatGPT 6.3 Astra 追踪盲盒骰子](#item-ai-creator-2) ⭐️ 8.0/10
+3. [US Agencies Hit by AI Hack](#item-ai-creator-3) ⭐️ 8.0/10
+4. [AI 带来的不是解放，而是加班与内卷](#item-ai-creator-4) ⭐️ 8.0/10
+5. [Jensen Huang 丑闻与国会听证会风波](#item-ai-creator-5) ⭐️ 8.0/10
+6. [OpenAI Skydive 玩坏 GTA 6 警察梗](#item-ai-creator-6) ⭐️ 8.0/10
+7. [Meta 计划买下并粉碎数百万本书来训练 AI](#item-ai-creator-7) ⭐️ 8.0/10
+8. [Anthropic 宣称人类再也跟不上 AI 的步伐](#item-ai-creator-8) ⭐️ 8.0/10
+9. [Microsoft AI 负责人：温水煮青蛙](#item-ai-creator-9) ⭐️ 8.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [Nvidia 股价腰斩爆点准备](https://www.reddit.com/r/wallstreetbets/comments/1ylrw5w/nvidia_stock_sinks_further_erases_50_of_its/) ⭐️ 8.0/10
+### [Nvidia 市值腰斩](https://www.reddit.com/r/technology/comments/1yltnsb/nvidia_stock_sinks_further_erases_50_of_its/) ⭐️ 8.0/10
 
-英伟达股价自 10 月高点以来持续崩盘，市值直接蒸发了 50%。曾经的 AI 神话瞬间跌落神坛，华尔街赌场（WSB）散户正陷入狂欢与哀嚎交织的极端情绪中。
+作为这几年 AI 狂潮绝对风向标的 Nvidia，其股价自 10 月高点以来遭遇滑铁卢，市值直接蒸发了整整 50%。曾经高不可攀的 AI 之神，如今成了资本市场最惨烈的过山车现场。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「梗图与推文脚本」** 一图胜千言·梗图脚本：使用经典的「两格对比」或「滑梯下坠」格式。左边标签：「October peak（10 月巅峰）」；右边标签：「50% market cap gone（市值蒸发一半）」。
-
-极简英文推文初稿：
+**「极简推文与互动」** 英文推文初稿：
 50% gone in a flash.
 
-极具攻击性的第一条回复：
-are you buying the dip or crying in the bathroom?
+极化首评（引导站队）：
+Is the AI bubble finally popping or just taking a breather?
 
-**「社区神评槽点」** 评论区充满了各种阴阳怪气与破产梗，有人开始借特斯拉和 Jack Welsh 的裁员逻辑来调侃整个科技股的泡沫现状。
-
-**标签**: `#nvidia`, `#stocks`, `#marketcrash`, `#wallstreetbets`, `#ai`
+**标签**: `#nvidia`, `#crypto`, `#ai`, `#markets`, `#stocks`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [Jack Clark: 2027 will feel 10x faster](https://www.reddit.com/r/singularity/comments/1ylnhlz/anthropic_cofounder_jack_clark_says_next_year/) ⭐️ 8.0/10
+### [ChatGPT 6.3 Astra 追踪盲盒骰子](https://www.reddit.com/r/singularity/comments/1ylu620/chatgpt_63_astra_successfully_tracks_a_die_roll/) ⭐️ 8.0/10
 
-Anthropic 联合创始人 Jack Clark 警告大家圣诞节多睡点觉，因为 2027 年的进展速度会是今年的 10 倍，直接划开历史时代的分界线。这引发了关于生存焦虑、工作价值以及资本疯狂加速的巨大恐慌。
+未来已来还是科幻连载？AI 连杯子里的骰子都能凭推理盲猜追踪了，人类最后的桌面游戏防线正在失守。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「梗图脚本与英文推文」** 一图胜千言·梗图脚本：采用“大脑超载”或“日历撕裂”对比图。上方标签：&\#x27;2026: AI is moving fast&\#x27;；下方标签：&\#x27;2027: 10x speed, good luck&\#x27;。
+**「梗图脚本与极简推文」** 【梗图脚本】左右两格对比：左边是人类聚精会神摇骰子，右边是带有透视光效的机器眼。
+图片内文字：Human: 🎲 / ChatGPT 6.3 Astra: X-ray mode
 
-极简英文推文初稿：
-\`sleep while you still can.\`
+【极简英文推文初稿】
+ai is playing three-card monte with us now
 
-极具两极分化的首转回复（用于引战与互动）：
-\`are you quitting your job or doubling down on copium?\`
+【两极分化首评互动】
+Are we testing AI on board games because we already lost everything else?
 
-**「社区神评槽点」** 网友锐评：‘Sure, putting your worth on work is unhealthy, but a sense of worth doesn&\#x27;t pay rent.’ 另一条神比喻直指现实：‘A better analogy for AI isn&\#x27;t a tool, it&\#x27;s a bulldozer vs. an anthill.’
-
-**标签**: `#AI`, `#Anthropic`, `#Singularity`, `#FutureOfWork`, `#TechTrends`
+**标签**: `#AI`, `#ChatGPT`, `#Tech Trends`, `#Viral`, `#Computer Vision`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [WSB 撤回 Nvidia 股票推荐](https://www.reddit.com/r/wallstreetbets/comments/1ylq2kl/were_pulling_our_nvidia_stock_pick_its_time_to/) ⭐️ 8.0/10
+### [US Agencies Hit by AI Hack](https://www.reddit.com/r/technology/comments/1yllq0q/81_us_agencies_hit_by_ai_hack_exploiting/) ⭐️ 8.0/10
 
-散户大本营 r/wallstreetbets 官方宣布撤回 Nvidia 股票推荐，号召大家割肉离场。完美的韭菜割在地板上的经典剧本，瞬间引爆全网的亏损色情片（loss porn）狂欢与恐慌情绪。
+81 个美国政府部门遭到由 AI 驱动的网络攻击，漏洞直指微软。AI 自动化黑客攻击与政府机构的大规模沦陷形成了极具讽刺意味的强烈对比，直接拉满科技焦虑感。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「一图胜千言·梗图脚本」** 使用“绝对底部”对比图（2x2 格式）：左上标着‘WSB 说割肉’，右上标着‘我亏了 7 千卖出’，左下标着‘主力笑纳筹码’，右下标着‘绝对历史大底’。
+**「X 平台爆款复刻指南」** 【梗图脚本】
+采用经典两格对比（POV）：
+\- 左图标签：&quot;Multi-billion dollar security budget&quot;（价值数十亿美元的安全预算）
+\- 右图标签：&quot;One AI script using a Microsoft bug&quot;（一个利用微软漏洞的 AI 脚本）
 
-**「极简英文推文与互动」** 推文初稿：WSB just gave up on nvidia. bottom is in.
-首评争议钓鱼问句：is this the exact moment retail sold at the absolute bottom?
+【极简英文推文初稿】
+\- 推文：81 US agencies. One Microsoft bug. AI doesn&\#x27;t sleep.
+\- 互动首评：patch Tuesday or just surrender?
 
-**「社区神评槽点」** “我刚亏了 7 千块割肉，所以大底绝对已经到了。”
-
-**标签**: `#nvidia`, `#wallstreetbets`, `#crypto\_and\_stocks`, `#market\_panic`, `#viral\_drama`
+**标签**: `#AI`, `#Cybersecurity`, `#Microsoft`, `#Government`, `#Hacking`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [美股大跌与英伟达重挫](https://www.reddit.com/r/stocks/comments/1ylrdbv/dow_tumbles_nearly_800_points_and_wipes_out_2026/) ⭐️ 8.0/10
+### [AI 带来的不是解放，而是加班与内卷](https://www.reddit.com/r/technology/comments/1yllkha/tech_workers_say_ai_is_increasing_their_workload/) ⭐️ 8.0/10
 
-道指暴跌近 800 点，纳指与道指全年涨幅全线归零。而英伟达再跌 2%创年内新低，较年内高点跌幅超 35%，直接把市场信仰砸成粉碎。
+科技公司吹嘘 AI 能解放劳动力，现实却是：打工人不仅没轻松，反而因为要收拾 AI 搞出来的烂摊子和面对无休止的指标而深度过劳。资本的提效，最终成了加在码农身上的双倍枷锁，甚至逼得大家开始考虑组建工会。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「一图胜千言与推文初稿」** 【梗图脚本】：采用两格对比，左边标注 &quot;Jensen Huang returns&quot;（黄仁勋回归），右边标注 &quot;All gains wiped out&quot;（所有涨幅归零）。
+**「一图胜千言·梗图脚本」** 视觉形式：两格漫画对比。左边标题：“CEO 想象中的 AI”——画面是一个人喝着咖啡，AI 自动干完所有活；右边标题：“打工人现实中的 AI”——画面是一个人焦头烂额，同时在改 AI 生成的 Bug、应付无休止的 Shadow IT 并处理两倍的工作量。
+图片内精简文字标签：
+\- Left: &quot;AI does the job&quot;
+\- Right: &quot;Fixing AI&\#x27;s mess + 2x workload&quot;
 
-【英文推文初稿】：
-nvidia really gave it all back
+**「极简英文推文初稿」** Tweet: &quot;ai didn&\#x27;t replace jobs, it just doubled the burnout&quot;
+First-reply question: &quot;Are you fixing more AI code than writing your own now?&quot;
 
-【争议回复勾子】：
-Are you buying the dip or panic selling?
+**「社区神评槽点」** “Growth for the sake of growth is the ideology of the cancer cell.”（为了增长而增长，简直就是癌细胞的思想。）
 
-**「社区神评槽点」** 散户心态各异：有人调侃闭眼等 1 月好交养老金（Roth）底仓，也有人悲观预测英伟达还要再跌 50%跌到 60 美元，甚至还有人老调重弹甩锅给政治。
-
-**标签**: `#stocks`, `#nvidia`, `#marketcrash`, `#crypto`, `#finance`
+**标签**: `#ai`, `#tech workers`, `#burnout`, `#unions`, `#workplace`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [Nah we are cooked](https://www.reddit.com/r/singularity/comments/1ylpg23/nah_we_are_cooked/) ⭐️ 8.0/10
+### [Jensen Huang 丑闻与国会听证会风波](https://www.reddit.com/r/pcmasterrace/comments/1ylw8x6/jensen_huang_nvidia_ceo_admitted_sex_with_more/) ⭐️ 8.0/10
 
-AI 生成视频工具对传统动画行业的冲击引发了剧烈争议。面对高昂的评论热度与两极分化的观点，人们开始恐慌或质疑动画师饭碗是否真的不保。
+Nvidia CEO 詹森·黄（Jensen Huang）近日承认与多名外国女性有染，由于此前涉及国会听证会，这一爆料直接引发了关于“作证是否涉及虚假陈述”的严重法律与信任危机。科技巨头掌门人的私生活与地缘政治/国会审查碰撞出极强的讽刺张力。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「爆款操作台」** 【梗图脚本】
-采用经典的“左思右想 vs 现实”对比图：左边标签写着“2D Animators \(years of practice\)”，右边标签写着“AI prompt: red dragon fight \(0.5s\)”
+**「推文与梗图筹备」** 一图胜千言·梗图脚本：采用经典的“对比（Before vs After）”格式。左侧标签写着“Jensen Huang talking about AI &amp; chips”，右侧标签写着“Jensen Huang explaining his foreign affairs to congress”。
 
-【极简英文推文初稿】
-\- Draft 1: animator jobs are officially cooked.
-\- Draft 2 \(Reply Question\): would you actually watch a full 2-hour AI movie?
+极简英文推文初稿：
+jensen huang speedrunning every boss fight this year
 
-**标签**: `#AI`, `#Animation`, `#Job Displacement`, `#Viral`, `#Tech Debate`
+极具两极分化的首评互动问题：
+Is this worse for Nvidia&\#x27;s stock or just pure entertainment?
+
+**「社区神评槽点」** 社区最损的评论直指 Nvidia 内部员工的狂热追随心态：“员工靠股票成百万富翁，所以把这当成邪教一样盲目护主，生怕公司倒了发不了财。”
+
+**标签**: `#nvidia`, `#jensen-huang`, `#ai-drama`, `#tech-news`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [Anthropic 高估值引发 WSB 质疑](https://www.reddit.com/r/wallstreetbets/comments/1ylt97k/why_does_anthropic_have_such_a_high_valuation/) ⭐️ 8.0/10
+### [OpenAI Skydive 玩坏 GTA 6 警察梗](https://www.reddit.com/r/singularity/comments/1yl94k7/openai_skydive_will_kill_the_cops_and_swat_in_gta/) ⭐️ 8.0/10
 
-核心爆点：WSB 网友直击灵魂发问——既然每个月都有更强的 AI 代理横空出世，Anthropic 凭什么能拿天价估值？
-情绪钩子：精准戳中资本泡沫与技术内卷的焦虑，直指高估值与月度产品迭代之间的荒谬错位。
+当全网都在等 GTA 6 时，社区开始整活：幻想用 OpenAI 的神秘新项目（Skydive）直接把游戏里的警察和 SWAT 智商按在地上摩擦。赛博朋克照进现实，NPC 还没开打就已经瑟瑟发抖。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「梗图与推文备战」** 一图胜千言·梗图脚本：
-\- 视觉格式：经典的 4 步无厘头闭环逻辑图或“旋转门”膨胀对比。
-\- 图内标签：左边标签 &quot;this month&\#x27;s killer agent&quot;，右边标签 &quot;multi-billion valuation&quot;，中间标签 &quot;just wait 30 days&quot;。
+**「爆款推文与梗图筹备」** 【梗图脚本】
+左右对比图：左边是“R 星费尽心机设计的全美最强 AI 警察”，右边是“OpenAI Skydive 降维打击下的无助 NPC”。
 
-极简英文推文初稿：
-\- 推文：&quot;paying billions for an agent that gets outdated in 30 days&quot;
-\- 第一层回复互动：&quot;are we buying software or renting vaporware?&quot;
+【极简英文推文初稿】
+gta 6 cops never stood a chance.
 
-**标签**: `#AI`, `#Anthropic`, `#Valuation`, `#WallStreetBets`, `#Tech Bubbles`
+【极 polarizing 第一条回复】
+Will AI make NPCs smarter or just more depressed?
+
+**标签**: `#AI`, `#OpenAI`, `#Gaming`, `#GTA 6`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [r/antiai 热门贴：AI 治愈癌症还是毒害研究](https://www.reddit.com/r/antiai/comments/1ylq12s/wont_it_be_great_when_ai_cures_cancer/) ⭐️ 8.0/10
+### [Meta 计划买下并粉碎数百万本书来训练 AI](https://www.reddit.com/r/technology/comments/1ylfsfg/court_documents_reveal_metas_plans_to_buy_and/) ⭐️ 8.0/10
 
-当科技狂热者还在高喊“AI 即将治愈癌症”时，现实是最新最先进的超级 AI 模型直接把真实的癌症研究给“毒害”了。这种残酷的反差与讽刺，瞬间戳破了硅谷的完美牛皮。
+法庭文件曝光：Meta 曾计划直接买下并物理毁灭数百万册图书来训练 AI 模型。这种赛博朋克式的“买书做成一次性消遣”操作，瞬间点燃了版权保护派与实用主义者的怒火与对立。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「推文及梗图准备」** 【梗图脚本】
-采用经典的“理想 vs 现实”两格对比图。左格（理想）：一个闪闪发光的脑子标签写着『ai cures cancer』；右格（现实）：一堆乱码和毒气罐，标签写着『ai poisons research』。
+**「一图胜千言·梗图脚本」** 使用“特洛伊木马 / 机械绞肉机”对比图。左边标签写着：&\#x27;Buying books&\#x27;（买书），右边标签写著：&\#x27;Shredding for AI LLM&\#x27;（为了大模型碎尸万段）。画面中央加一句戳心文案：&\#x27;Burn the past to feed the future.&\#x27;
 
-【极简英文推文初稿】
-\- 推文：ai is curing cancer by poisoning the research.
-\- 首评互动：are you still waiting for the ai medical miracle?
+**「极简英文推文与互动」** 初稿推文：
+meta literally buying books just to shred them for ai.
 
-**标签**: `#AI`, `#Healthcare`, `#Controversy`, `#Reddit`, `#Viral`
+首转钓鱼回复：
+would you rather see a book shredded or pirated?
+
+**「社区神评槽点」** 评论区吵翻：有人认为被粉碎的不过是二手市场的廉价废纸和垃圾书（如 93 年的比利·偶像圣诞食谱），根本算不上文化浩劫；另一派则怒斥这种为了数据吞噬一切的傲慢毫无底线。
+
+**标签**: `#AI`, `#Meta`, `#Copyright`, `#Controversy`, `#TechDrama`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [Michael Saylor Bitcoin On Sale](https://www.reddit.com/r/wallstreetbets/comments/1ylqybc/michael_saylor_says_bitcoin_is_on_sale_at_33/) ⭐️ 8.0/10
+### [Anthropic 宣称人类再也跟不上 AI 的步伐](https://www.reddit.com/r/singularity/comments/1ylrvld/its_here_apparently/) ⭐️ 8.0/10
 
-Michael Saylor 宣称比特币跌破 200 周均线 33% 属于“大甩卖”，遭到 r/wallstreetbets 社区无情嘲讽，被讽刺为手里囤满魔豆、急着寻找下一个更大接盘侠的狂热赌徒。
+Anthropic 官方正式发声，称“人类再也跟不上 AI 步伐”的时代已经拉开序幕。评论区瞬间炸锅，一边是硅谷大佬疯狂建末日地堡的恐慌，一边是网友整活自嘲“至少我的愚蠢是不可被超越的”。这种官方严肃预警与网友黑色幽默的强烈反差，是引爆 X 平台的绝佳素材。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「一图胜千言与推文初稿」** 【梗图脚本】
-采用经典“大甩卖（Fire Sale）”荒诞讽刺对比图。
-图片标签：
-\- 左侧：“Michael Saylor: Magic beans on sale\!”
-\- 右侧：“Everyone else: Sir, this is a Wendy&\#x27;s.”
+**「梗图脚本与推文初稿」** 【一图胜千言·梗图脚本】
+采用经典的“两格对比”格式（左图：Anthropic 官方发布会大屏幕写着“人类再也跟不上 AI”；右图：普通网友正躺在沙发上刷手机吃薯片，配文标签：-&quot;we&\#x27;re doomed&quot; / + &quot;anyway, what&\#x27;s for dinner&quot;）。
 
 【极简英文推文初稿】
-greater fool wanted
+\- 英文推文：we officially can&\#x27;t keep up anymore.
+\- 互动首评（Polarizing First-Reply）：are you building a bunker or just accepting your new robot overlords?
 
-【极化首评互动】
-are you buying the dip or becoming the exit liquidity?
+**「社区神评槽点」** “他们永远打败不了我。哪怕是 ASI（人工粗糙智能）也无法与我相提并论。”（讽刺意味拉满，网友坚守人类最后的倔强：菜得理直气壮）
 
-**「社区神评槽点」** 社区最损神评：“Man who amassed strategic hoard of magic beans declares magic beans are on sale as people stop buying magic beans.”（囤了一大堆战略级魔豆的人，在大家不买魔豆的时候宣布魔豆正在大甩卖。）
-
-**标签**: `#bitcoin`, `#crypto`, `#michael-saylor`, `#wallstreetbets`, `#market-drama`
+**标签**: `#AI`, `#Anthropic`, `#Singularity`, `#AGI`, `#TechDrama`
 
 ---
 
 <a id="item-ai-creator-9"></a>
-### [Goldman Sachs ANT IPO Price Target Controversy](https://www.reddit.com/r/stocks/comments/1yllw46/goldman_sachs_just_gave_ant_a_price_target_of_164/) ⭐️ 8.0/10
+### [Microsoft AI 负责人：温水煮青蛙](https://www.reddit.com/r/technology/comments/1ylqmy9/microsoft_ai_chief_alarmed_at_pace_of_development/) ⭐️ 8.0/10
 
-High-signal creator notes for X \(Twitter\): Goldman Sachs served as the lead underwriter for ANT&\#x27;s IPO at $83 a month ago, buying up 20.5% of the shares, only to slap a $164 price target on it now. The blatant conflict of interest and obvious attempt to pump the stock for retail bagholders has sparked outrage.
+微软 AI 负责人公开警告 AI 发展速度太快，用了“温水煮青蛙”的比喻。一个疯狂推动 AI 浪潮的巨头高管突然当起吹哨人，这种“自己点火却嫌火大”的虚伪感瞬间引爆社区嘲讽。
 
-rss · Reddit Viral Top 10 · 12月16日 01:36
+rss · Reddit Viral Top 10 · 12月16日 05:16
 
-**「一图胜千言·梗图脚本与推文」** Meme Visual Idea: 2-stage timeline contrast. Left: &\#x27;IPO Pricing \(Goldman\): $83 \(Quiet, cheap bags for insiders\)&\#x27;. Right: &\#x27;1 Month Later \(Goldman\): $164 \(Pump for retail bagholders\)&\#x27;. 
+**「一图胜千言·梗图脚本」** 使用经典的“两格漫画 / 左右对比”梗图。左边标签：“microsoft in 2023: ship ai or die”（疯狂催更），右边标签：“microsoft ai chief now: we are boiling the frog”（惊恐跳脚）。
 
-Punchy English Draft: 
-goldman bought at $83, then doubled the target to $164. classic.
+**「极简英文推文初稿」** 草稿：pyro arsonist complains about the smoke.
+首条回复争议提问：are they panicking because of ethics, or because they are losing the race?
 
-Polarizing First-Reply: 
-is this brilliant banking or legal market manipulation?
+**「社区神评槽点」** 网友锐评：“我猜微软想踩刹车纯粹是因为他们的模型落后别人了。”还有人吐槽花 2200 万 token 成本去偷人类的代码来解数学题，简直是科技界的黑色幽默。
 
-**标签**: `#stocks`, `#market manipulation`, `#goldman sachs`, `#ipo`, `#retail investors`
+**标签**: `#AI`, `#Microsoft`, `#TechDrama`, `#FutureOfWork`
 
 ---
 
