@@ -1,243 +1,182 @@
 # Horizon 每日速递 - 2026-12-17
 
-> 从 13 条内容中筛选出 10 条重要资讯。
+> 从 13 条内容中筛选出 8 条重要资讯。
 
 ---
 
 **AI 创作者雷达**
-1. [AI 提示词伪创作争议](#item-ai-creator-1) ⭐️ 8.0/10
-2. [AI 虚假图片攻陷主流板块爆红事件](#item-ai-creator-2) ⭐️ 8.0/10
-3. [Google 10 亿美元 FTC 和解与 AI 模式退出机制](#item-ai-creator-3) ⭐️ 8.0/10
-4. [GPT astra and tech anxiety](#item-ai-creator-4) ⭐️ 8.0/10
-5. [OpenAI 与 Oracle 的天价数据中心账单](#item-ai-creator-5) ⭐️ 8.0/10
-6. [加州警察追逐战搜出 2 亿美元英伟达芯片](#item-ai-creator-6) ⭐️ 8.0/10
-7. [OpenAI 封号大戏与社区反噬](#item-ai-creator-7) ⭐️ 8.0/10
-8. [多伦多通过一年期 AI 数据中心禁令](#item-ai-creator-8) ⭐️ 7.0/10
-9. [Principal CEO: Signs &\#x27;AI was involved&\#x27; in cyberattack](#item-ai-creator-9) ⭐️ 7.0/10
-10. [OpenAI 解决百万美元数学难题](#item-ai-creator-10) ⭐️ 6.0/10
+1. [Andrew Yang 与新闻主播谈 AI 与全民基本收入 \(UBI\)](#item-ai-creator-1) ⭐️ 8.0/10
+2. [Epstein Files Lip-Reading AI Viral Prep](#item-ai-creator-2) ⭐️ 8.0/10
+3. [r/antiai 内部大乱斗](#item-ai-creator-3) ⭐️ 8.0/10
+4. [Meta 发布 Muse Video 2](#item-ai-creator-4) ⭐️ 8.0/10
+5. [AI 与盗版之争：立场对立的极简推文准备](#item-ai-creator-5) ⭐️ 8.0/10
+6. [AI 与人类艺术之争崩溃宣泄](#item-ai-creator-6) ⭐️ 8.0/10
+7. [AI 与比特币安全性争议](#item-ai-creator-7) ⭐️ 8.0/10
+8. [20 岁大学生全仓比特币：极致信仰与高风险博弈](#item-ai-creator-8) ⭐️ 8.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [AI 提示词伪创作争议](https://www.reddit.com/r/antiai/comments/1ymz2br/something_im_proud_of/) ⭐️ 8.0/10
+### [Andrew Yang 与新闻主播谈 AI 与全民基本收入 \(UBI\)](https://www.reddit.com/r/singularity/comments/1ymzw4e/who_wants_any_of_this_are_we_angry_enough_about/) ⭐️ 8.0/10
 
-核心爆点：有人竟能为“打几个字让 AI 干活”感到深深的自豪，这种理直气壮的白嫖感直接把反 AI 社区整不会了。
-情绪钩子：拼死拼活练十年画技的人不如一个回车键，这不仅是审美的坍塌，更是对人类尊严的降维打击。
+新闻主播在采访 Andrew Yang 时当场破防，对着 AI、自动化与 UBI（全民基本收入）发出绝望怒吼：“谁想要这破玩意？！我们难道还不够愤怒吗？！”这种对技术失控和未来就业的本能恐惧，直接戳中了当代打工人的集体焦虑。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「时效性与爆发原因」** 该话题在 r/antiai 上短时间内斩获超千赞，正值“AI 生成艺术算不算创作”的舆论撕裂期，精准踩中了传统创作者与 AI 使用者之间的信任危机与阶层对立。
+**「极简推文与梗图脚本」** 【梗图脚本】
+采用经典“崩溃的现代人”对比图或两格漫画：
+\- 左图标签：Tech Bros: &quot;AI will set you free\!&quot;
+\- 右图标签：Actual Humans: &quot;Who wants any of this?\!&quot;
 
-**「一图胜千言与推文初稿」** 【梗图脚本】
-\- 格式：两格对比图（POV：手艺人苦练 vs AI 输入框大佐自嗨）
-\- 左图标签（Label）：10 years of suffering
-\- 右图标签（Label）：I am an artist \(hit enter\)
+【英文推文初稿】
+who actually wants any of this?
 
-【极简英文推文初稿】
-\- 推文：typing words is not creating art
-\- 互动首评（Polarizing First-Reply）：is typing a prompt harder than holding a pencil?
+【高互动首评】
+are we angry enough yet, or are we waiting to starve?
 
-【社区神评槽点】
-\- “I finally made something...” No, you did not.
-
-**标签**: `#AI`, `#controversy`, `#prompt-engineering`, `#community-drama`, `#social-media`
+**标签**: `#AI`, `#UBI`, `#Automation`, `#Andrew Yang`, `#FutureOfWork`
 
 ---
 
 <a id="item-ai-creator-2"></a>
-### [AI 虚假图片攻陷主流板块爆红事件](https://www.reddit.com/r/antiai/comments/1ymvoi2/this_post_on_rinteresting_with_almost_40k_upvotes/) ⭐️ 8.0/10
+### [Epstein Files Lip-Reading AI Viral Prep](https://www.reddit.com/r/SipsTea/comments/1yn3tp1/the_epstein_files_according_to_lipreading_ai_dont/) ⭐️ 8.0/10
 
-一张毫无营养的 AI 生成图片竟然在主流板块狂揽近 4 万高赞，而版主选择直接无视。当互联网开始疯狂追捧电子垃圾，真实摄影的价值正在被彻底解构。
+当爱泼斯坦档案遇上“AI 唇语解读”，政坛黑幕直接变成了赛博整活现场，引发全网对权贵伪善的无情嘲讽。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「一图胜千言与推文初稿」** 梗图脚本：经典“讽刺循环”四格或对比图。左边标着“9 年前的真实摄影（几百赞）”，右边标着“AI 无脑复刻版（4 万赞）”。图片下方配文：&\#x27;dead internet theory confirmed&\#x27;。
+**「梗图与推文脚本」** 【梗图脚本】使用经典“双重标准/盲目信任”对比图。左边标签：Real Evidence。右边标签：AI Lip-Reading Drama。
+【极简推文初稿】we trust ai for gossip before justice.
+【争议首评互动】Are we laughing at the crimes or the fact that a robot has to translate it for us?
 
-极简英文推文初稿：
-40k upvotes for ai slop.
+**「社区神评槽点」** 评论区直接开黑：有网友神吐槽“Voted him in. Twice.”（选了他两次呢），还有人灵魂发问到底是用 AI 还是人工唇语，直接把严肃政治丑闻解构成了黑色幽默。
 
-极化首评互动：
-are you guys actually falling for this or just pretending?
-
-**「社区神评槽点」** “这种电子垃圾空洞得令人发指，哪怕只被骗了一秒钟，我都觉得自己像个傻子。”“为什么非要用 AI 重新生成一张一模一样的？这群人脑子有毛病吧。”
-
-**标签**: `#ai-art`, `#controversy`, `#reddit`, `#culture-war`, `#ai-slop`
+**标签**: `#AI`, `#Viral`, `#Politics`, `#Reddit`
 
 ---
 
 <a id="item-ai-creator-3"></a>
-### [Google 10 亿美元 FTC 和解与 AI 模式退出机制](https://www.reddit.com/r/technology/comments/1ymey1t/google_to_pay_1_billion_let_schools_opt_out_of_ai/) ⭐️ 8.0/10
+### [r/antiai 内部大乱斗](https://www.reddit.com/r/antiai/comments/1yn160y/this_sub_sucks/) ⭐️ 8.0/10
 
-Google 砸下 10 亿美元与 FTC 达成和解，并被迫允许学校在 AI 模式中一键“退订”。这直接戳破了科技巨头所谓的“AI 功能无法关闭是技术必然”的伪谎言——原来只要监管重拳到位，连“不可逆”的 AI 都能随时关掉。
+反 AI 核心阵营红迪子版块 r/antiai 惨遭“破防”，用户发帖怒喷自家版块被 pro-AI 攻陷、评论遭删除，演变成了一场反 AI 内部的 MOD 大战与成分论。这种回音室失守的戏剧性反转，是 X 平台上围观群众最爱看的互联网内斗大戏。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「梗图脚本与英文推文」** 【一图胜千言·梗图脚本】
-采用经典对立对比：左边是“日常推文”标签（写着：强制推送 AI，技术上根本关不掉！），右边是“现实结果”标签（写着：交 10 亿美元罚款后，立刻就能关了）。
+**「一图胜千言与推文脚本」** 【梗图脚本】采用“特洛伊木马 / 内鬼”对比格式：左边写着“Our pure anti-ai safe space”，右边打开木马写着“Wait, everyone here is pro-ai now?”。
 
 【极简英文推文初稿】
-Draft 1: Turns out AI can be turned off for $1 billion.
-Draft 2: what else can suddenly be disabled for a billion dollars?
+antis are losing their safe spaces
 
-**「社区神评槽点」** 社区最讽刺的槽点直指权力与金钱的关系：“究竟得把事情搞砸到什么地步，才能在这种政府手下逼出 FTC 的实际行动？”以及，“你的定期提醒：每一个宣称‘无法关闭’的 AI 功能，都只是公司在硬推 Fetch（强行制造需求）的选择。”
+【对立首评互动】
+Are they getting brigaded or are people just getting tired?
 
-**标签**: `#Google`, `#FTC`, `#AI`, `#Regulation`, `#Education`
+**「社区神评槽点」** 评论区直接开启侦探模式，直指隔壁 aiwars 和 defendingaiart 两个阵营的疯狂渗透，甚至连版主自己内部对立的黑历史都被扒了出来，主打一个“还没开打，内部先互咬”。
+
+**标签**: `#ai-drama`, `#community-wars`, `#reddit`, `#ai-ethics`
 
 ---
 
 <a id="item-ai-creator-4"></a>
-### [GPT astra and tech anxiety](https://www.reddit.com/r/antiai/comments/1ymtsi6/is_this_real/) ⭐️ 8.0/10
+### [Meta 发布 Muse Video 2](https://www.reddit.com/r/singularity/comments/1ymqoxm/meta_just_released_muse_video_2_did_the_us_just/) ⭐️ 8.0/10
 
-短短 4 年内 AI 的恐怖演进速度让全网破防，用户面对高度拟真甚至令人窒息的工具能力直呼“人类彻底完蛋了”。评论区直接撕裂成两派：一派还在盲目笃信“AI 能治愈癌症”的宏大叙事，另一派则冷酷反讽：“造更多数据中心能阻止失业和盗图吗？这简直是极权社会的终极梦想。”
+Meta 突袭发布 Muse Video 2，直接引爆社区灵魂拷问：美国总算在 AI 视频赛道追上 Kling 和 Seedance 了吗？大厂军备竞赛永远不缺戏剧性。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「爆款内容策略」** 【一图胜千言·梗图脚本】
-采用经典的“双重现实对比”模板（2 格分镜）：
-\- 左图（乐观派幻觉）：精美大字标语 “AI WILL CURE CANCER \(AI 将治愈癌症\)”，配图是一群穿着白大褂的科技高管在香槟庆祝。
-\- 右图（底层残酷现实）：精美大字标语 “MEANWHILE YOUR JOB \(与此同时你的工作\)”，配图是服务器机房着火，员工工位被直接搬空。
+**「梗图脚本与英文推文」** 一图胜千言·梗图脚本：采用赛跑冲刺对比格式。左边标签：US AI \(迟到但来了\)，右边标签：Kling &amp; Seedance \(正在前面喝咖啡\)。
 
-【极简英文推文初稿】
-\- 推文：we are so cooked.
-\- 互动首评：if ai cures cancer but replaces every job, who&\#x27;s paying for the treatment?
+极简英文推文初稿：
+\- Muse Video 2 dropped. Did the US finally catch up?
+\- Are we still chasing Kling?
 
-【社区神评槽点】
-\- “Wait, how does building more data centers fix people losing their jobs or getting their art scraped? Like what? Seriously more servers doesn&\#x27;t magically make companies pay artists.”
-
-**标签**: `#AI`, `#Viral`, `#TechAnxiety`, `#Debate`, `#FutureOfWork`
+**标签**: `#AI`, `#Meta`, `#Video Generation`, `#Tech Competition`, `#Viral`
 
 ---
 
 <a id="item-ai-creator-5"></a>
-### [OpenAI 与 Oracle 的天价数据中心账单](https://www.reddit.com/r/stocks/comments/1ymqih7/openai_may_owe_orcl_more_than_its_current_annual/) ⭐️ 8.0/10
+### [AI 与盗版之争：立场对立的极简推文准备](https://www.reddit.com/r/antiai/comments/1yn1vvx/ai_bros_really_comparing_ai_to_piracy/) ⭐️ 8.0/10
 
-OpenAI 承诺向 Oracle 支付的数据中心建设费用高达每年 550 亿至 800 亿美元，这一单笔账单甚至超过了 OpenAI 目前的全年总营收。疯狂的基建赌局与微薄的现实收入形成巨大反差。
+AI 支持者竟然把 AI 训练比作数字盗版，引发反 AI 社群的强烈嘲讽与围观。最大的讽刺在于：盗版好歹保留了原作品并实现了文化普惠，而 AI 训练则是把无数人类心血吞噬并榨干成黑盒模型，两者根本不是一回事。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「爆款内容准备」** 【梗图脚本】使用 2 列对比图。
-\- 左侧标签：OpenAI Total Annual Revenue
-\- 右侧标签：Oracle Data Center Annual Bill \(55B - 80B\)
+**「一图胜千言·梗图脚本与英文初稿」** 【梗图脚本】：使用两栏对比图。左边是经典海盗船长标签“Piracy（保留原物/文化共享）”，右边是 AI 服务器标签“AI Training（碾碎一切/不留痕迹）”。
 
-【极简英文推文初稿】
-openai owes oracle more than it makes
+【极简英文推文初稿】：
+Don&\#x27;t insult piracy by comparing it to ai.
 
-【极简首评互动】
-who’s bailing them out first: msft or the taxpayer?
+【两极分化回复钩子】：
+is digital piracy more ethical than ai scraping?
 
-**「社区神评槽点」** 评论区最大槽点集中在微软是否会最终接盘救市，以及这种天价烧钱模式是否在复制历史上的泡沫，甚至有人调侃这只是换了个颜色的“同一件衬衫”。
+**「社区神评槽点」** 社群的核心共识在于：盗版至少不会剥夺原作者的所有权、不会摧毁原本的产品，甚至常常起到文化保存和传播的作用；而 AI 公司直接把所有人拉黑并洗劫数据库，根本无法相提并论。
 
-**标签**: `#OpenAI`, `#Oracle`, `#AI Infrastructure`, `#Tech Finance`, `#Market Drama`
+**标签**: `#AI`, `#Copyright`, `#Piracy`, `#Debate`, `#Reddit`
 
 ---
 
 <a id="item-ai-creator-6"></a>
-### [加州警察追逐战搜出 2 亿美元英伟达芯片](https://www.reddit.com/r/pcmasterrace/comments/1ymqcnt/california_police_chase_uncovers_more_than_200m/) ⭐️ 8.0/10
+### [AI 与人类艺术之争崩溃宣泄](https://www.reddit.com/r/antiai/comments/1ymz2xf/im_so_fucking_mad_rant/) ⭐️ 8.0/10
 
-加州一场普通的警察追逐战竟然顺藤摸瓜，搜出了价值高达 2 亿美元的英伟达 AI 芯片！当犯罪分子开着豪车逃跑，车里塞的不是毒品或现金，而是让全球大厂和 AI 狂人们眼红的硬通货，这种赛博朋克式的魔幻现实直接把荒诞指数拉满。
+人类一生的热爱，敌不过 AI 三分钟的无脑生成。当‘过程与灵魂’被市场无情抛弃，创作者面对的是无法回头的效率碾压。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「一图胜千言与推文脚本」** 【梗图脚本】
-采用经典「GTA 通缉星级」对比图：
-\- 左侧标签：1 Star \(偷车\)
-\- 右侧标签：6 Stars \(偷走价值 2 亿美元的英伟达 AI 芯片，直接惊动全美 AI 算力垄断局\)
+**「极简英文推文初稿与梗图脚本」** 梗图脚本：经典‘特洛伊木马’或‘四格逻辑崩溃’对比图。左边标着‘10 years of learning to draw’（十年学画），右边标着‘prompt: cool anime girl’（输入提示词），中间加一行极简白字：‘efficiency won’。
 
-【极简英文推文初稿】
-\- 推文：Grand Theft GPU is real.
-\- 互动首评：so how many actual GPUs was that, like three?
+极简英文推文初稿：
+we automated the soul so we could stare at screens faster
 
-【社区神评槽点】
-\- “才过去 4 分钟，这批芯片身价已经涨到 2.1 亿了。”
-\- “下一期的 Police Activity（美国警匪抓捕实录）绝对好看了。”
+对立首转互动提问：
+would you rather have a soul-crushing prompt or a human who actually cares?
 
-**标签**: `#Nvidia`, `#Hardware`, `#Crypto`, `#AI Tech`, `#Viral`
+**标签**: `#ai`, `#art`, `#controversy`, `#rant`, `#future-of-work`
 
 ---
 
 <a id="item-ai-creator-7"></a>
-### [OpenAI 封号大戏与社区反噬](https://www.reddit.com/r/ChatGPT/comments/1ymz1mv/theyre_already_trying_to_silence_the_people/) ⭐️ 8.0/10
+### [AI 与比特币安全性争议](https://www.reddit.com/r/Bitcoin/comments/1ymx436/last_week_cloudflares_ceo_and_bill_gates_warned/) ⭐️ 8.0/10
 
-OpenAI 封禁批评者的账号，早期支持者惨遭抛弃，付费用户怒而退订。极致的傲慢与金钱至上的吃相，引发全网强烈反噬。
+上周微软和 Cloudflare 还在警告 AI 会摧毁比特币，结果过去六周内美国 NASA、司法部等各大机构全被黑客攻破，唯独比特币安然无恙。这种科技大佬的言论与现实漏洞百出的强烈反差，成了绝佳的嘲讽素材。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「爆款内容策略与推文初稿」** 梗图脚本：经典两格对比。左图（过去）标签：“早期支持者：共建 AI 未来”；右图（现在）标签：“OpenAI：号封了，钱留下”。
+**「爆款内容与互动脚本」** 【梗图脚本】
+左右对比图：左边标签写着『AI breaks Bitcoin』，右边标签写着『NASA &amp; DOJ hacked』。讽刺那些天天操心区块链安全却管不好自己服务器的人。
 
-极简英文推文初稿：
-critics get banned, profits get higher
+【极简英文推文】
+\`ai breaks bitcoin? government got hacked again.\`
 
-极化首评互动：
-Are you still paying for your subscription after this?
+【争议首评】
+\`Is Microsoft’s code safer than the blockchain yet?\`
 
-**「社区神评槽点」** “Cancelled mine, at some point the bad service needs consequences.”（取消订阅了，垃圾服务总得付出点代价。）
+**「社区神评槽点」** 评论区都在讽刺微软自身的漏洞让黑客长驱直入，却好意思反过来操心比特币的安全性。有人调侃：『一切都崩溃了，除了比特币。』
 
-**标签**: `#OpenAI`, `#ChatGPT`, `#Drama`, `#AI`, `#Controversy`
+**标签**: `#bitcoin`, `#ai`, `#cybersecurity`, `#crypto`, `#hacking`
 
 ---
 
 <a id="item-ai-creator-8"></a>
-### [多伦多通过一年期 AI 数据中心禁令](https://www.reddit.com/r/pcmasterrace/comments/1ymrdql/toronto_passes_1year_ban_on_ai_data_centers/) ⭐️ 7.0/10
+### [20 岁大学生全仓比特币：极致信仰与高风险博弈](https://www.reddit.com/r/Bitcoin/comments/1ymsf3j/im_20_years_old_and_going_all_in_on_bitcoin/) ⭐️ 8.0/10
 
-多伦多市议会以 22-2 的压倒性票数通过了一项为期一年的 AI 数据中心临时禁令，理由是担心电费飙升和噪音污染。科技巨头疯狂扩张的脚步，终于在地方民生和高昂电费账单面前踩下了急刹车。
+一个 20 岁大学生发帖宣称将每一分钱都砸进比特币，并计划持仓 15 年直到 35 岁。贴子获得了极其罕见的 335 条评论对 68 个赞的高互动比，彻底引爆了关于年轻人盲目信仰加密货币与极端风险承担的激烈争论。
 
-rss · Reddit Viral Top 10 · 12月17日 11:57
+rss · Reddit Viral Top 10 · 12月17日 17:21
 
-**「推文及梗图方案」** 一图胜千言·梗图脚本：采用“Before vs. After”或讽刺对比格式。左图标签：&\#x27;Your electricity bill&\#x27;，右图标签：&\#x27;AI data center next door&\#x27;。
+**「一图胜千言与推文脚本」** 【梗图脚本】：使用经典的“双路线人生选择”对比图。
+\- 左侧标签：&quot;Hold USD&quot;（35 岁时在办公室苦哈哈打工）
+\- 右侧标签：&quot;All-in BTC at 20&quot;（35 岁时在海滩数钱 或 彻底归零）
 
-极简英文推文初稿：
-\`toronto said no to your ai data center\`
+【极简英文推文初稿】：
+all-in on btc at 20 is either genius or madness
 
-极具争议的第一条回复问题（用于引战与互动）：
-\`are local utility bills more important than training useless LLMs?\`
+【极 polarizing 第一回复】：
+best case you&\#x27;re rich at 35, worst case you&\#x27;re eating ramen in a dorm. worth it?
 
-**「社区神评槽点」** “Those data centers really took time and thoughtfulness to ruin their image so badly even the mafia that runs Toronto won&\#x27;t sell to them.”（这些数据中心把自己的名声搞得这么臭，连统治多伦多的黑手党都不想把地卖给它们了。）
+**「社区神评槽点」** 社区网友吐槽两极分化：有人冷嘲热讽认为年轻人为了梭哈放弃了年轻时的生活体验（“20 岁把钱全压进去，难道活到 120 岁去老年迪斯科吗？”），也有人指出他其实是从 15 岁就开始用零花钱慢慢买入，并非盲目冲动。
 
-**标签**: `#AI`, `#Data Centers`, `#Regulation`, `#Toronto`, `#Energy`
-
----
-
-<a id="item-ai-creator-9"></a>
-### [Principal CEO: Signs &\#x27;AI was involved&\#x27; in cyberattack](https://www.reddit.com/r/stocks/comments/1ymif0e/principal_ceo_signs_ai_was_involved_in_cyberattack/) ⭐️ 7.0/10
-
-Principal 金融集团 CEO 声称，导致其 401\(k\)客户资金被锁 12 天的网络攻击背后“有 AI 参与”。全网瞬间开启群嘲模式，看穿这不过是高管甩锅给 AI 新怪物的典型企业公关话术。
-
-rss · Reddit Viral Top 10 · 12月17日 11:57
-
-**「梗图脚本与英文推文」** 【梗图脚本】
-两格对比图。左边：“真实的漏洞”——写着被 IT 部门警告了五年的未修复 SQL 漏洞，标价$0。右边：“给公众的解释”——终结者机器人眼里闪着红光，标价“不可抗力 AI 攻击”。
-
-【极简英文推文初稿】
-Kevin from sales clicked a phishing link, but the CEO blamed Skynet.
-
-【第一条高互动回复钩子】
-Is &\#x27;AI&\#x27; just the corporate code for &\#x27;we cut our cybersecurity budget to zero&\#x27;?
-
-**「社区神评槽点」** “销售部的 Kevin 可能只是点了个钓鱼链接，但这依然会被贴上势不可挡、无法预见的 AI 攻击标签。” —— 讽刺现代企业只要出事就全怪 AI 的甩锅风气。
-
-**标签**: `#AI`, `#Cybersecurity`, `#Corporate Drama`, `#Stock Market`, `#AI Scapegoat`
-
----
-
-<a id="item-ai-creator-10"></a>
-### [OpenAI 解决百万美元数学难题](https://www.reddit.com/r/technology/comments/1yms8mi/openai_says_it_has_solved_another_milliondollar/) ⭐️ 6.0/10
-
-OpenAI 宣称又解决了一道价值百万美元的数学难题。高额奖金与 AI 算力黑箱的结合，再次挑动了人类对数学底线与资本溢价的神经。
-
-rss · Reddit Viral Top 10 · 12月17日 11:57
-
-**「极简英文推文与梗图脚本」** 【梗图脚本】
-经典“盲猜答案 vs AI 暴力破解”两格对比图。左侧：人类数学家熬夜十年（痛苦面具）；右侧：GPU 集群转动 0.5 秒（标价：$1,000,000）。
-
-【极简英文推文初稿】
-math just became a subscription fee.
-
-【第一条神回复钩子】
-Is it actually solved, or did it just hallucinate the right number?
-
-**标签**: `#AI`, `#OpenAI`, `#Mathematics`, `#Tech News`
+**标签**: `#bitcoin`, `#crypto`, `#investing`, `#reddit`, `#viral`
 
 ---
 
